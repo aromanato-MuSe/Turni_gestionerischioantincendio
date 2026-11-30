@@ -21801,7 +21801,12 @@
           ],
           "p0a": [
             {
-              "start": "09:40",
+              "start": "9:40",
+              "end": "10:45",
+              "person": "LOSS Francesca"
+            },
+            {
+              "start": "10:45",
               "end": "13:30",
               "person": "TOMASI MAURO"
             },
@@ -21825,7 +21830,12 @@
           ],
           "p1a": [
             {
-              "start": "09:40",
+              "start": "9:40",
+              "end": "10:45",
+              "person": "TOMASI MAURO"
+            },
+            {
+              "start": "10:45",
               "end": "14:30",
               "person": "GIACOMETTI FRANCESCO"
             },
@@ -23257,7 +23267,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-11-23T09:00:47.080Z",
+      "publishedAt": "2026-11-30T10:36:28.130Z",
       "publishedBy": "Andrea"
     }
   },
@@ -23718,5 +23728,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-11-28T13:54:45.892Z"
+  "lastUpdated": "2026-11-30T10:36:28.775Z"
 }
