@@ -21987,7 +21987,7 @@
           "ex_1796115452320": [
             {
               "start": "10:45",
-              "end": "14:30",
+              "end": "14:45",
               "person": "GIACOMETTI FRANCESCO"
             }
           ]
@@ -23283,7 +23283,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-01T08:59:43.194Z",
+      "publishedAt": "2026-12-01T13:44:26.720Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26165,5 +26165,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-01T08:59:43.949Z"
+  "lastUpdated": "2026-12-01T13:44:27.397Z"
 }
