@@ -22055,8 +22055,13 @@
             },
             {
               "start": "14:30",
-              "end": "18:10",
+              "end": "15:30",
               "person": "TRENTINI ELISABETTA"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "SIMONI EVELYN"
             }
           ],
           "p1a": [
@@ -22117,7 +22122,7 @@
             {
               "start": "15:30",
               "end": "18:10",
-              "person": "GIACOMETTI FRANCESCO"
+              "person": "TRENTINI ELISABETTA"
             }
           ],
           "p4": [
@@ -22234,6 +22239,11 @@
               "start": "10:00",
               "end": "13:00",
               "person": "AGNOLETTO Michael"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "GIACOMETTI FRANCESCO"
             }
           ],
           "ex_1796197953690_0": [],
@@ -23385,7 +23395,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-02T13:10:17.720Z",
+      "publishedAt": "2026-12-02T14:29:56.772Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26267,5 +26277,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-02T13:10:18.496Z"
+  "lastUpdated": "2026-12-02T14:29:57.529Z"
 }
