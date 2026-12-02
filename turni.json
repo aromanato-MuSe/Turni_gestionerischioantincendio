@@ -21981,7 +21981,7 @@
           "ex_1795088097265_0": [
             {
               "start": "14:30",
-              "end": "16:00",
+              "end": "16:30",
               "person": "SIMONI EVELYN"
             }
           ],
@@ -23385,7 +23385,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-02T11:43:36.290Z",
+      "publishedAt": "2026-12-02T13:10:17.720Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26267,5 +26267,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-02T11:43:37.228Z"
+  "lastUpdated": "2026-12-02T13:10:18.496Z"
 }
