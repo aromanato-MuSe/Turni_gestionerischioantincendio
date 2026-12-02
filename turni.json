@@ -22026,6 +22026,16 @@
           "p0a": [
             {
               "start": "09:40",
+              "end": "10:00",
+              "person": "AGNOLETTO Michael"
+            },
+            {
+              "start": "10:00",
+              "end": "13:00",
+              "person": "ELHALI MANAR"
+            },
+            {
+              "start": "13:00",
               "end": "13:30",
               "person": "AGNOLETTO Michael"
             },
@@ -22217,7 +22227,13 @@
             }
           ],
           "ex_1795424431250": [],
-          "ex_1796115452320": [],
+          "ex_1796115452320": [
+            {
+              "start": "10:00",
+              "end": "13:00",
+              "person": "AGNOLETTO Michael"
+            }
+          ],
           "ex_1796197953690_0": [],
           "ex_1796197953690_1": [],
           "ex_1796197953690_2": []
@@ -23131,7 +23147,8 @@
             "p-1b": true,
             "p1b": true,
             "ex_1795087960105": true,
-            "ref": true
+            "ref": true,
+            "ex_1796115452320": true
           },
           "3": {
             "alb0b": true,
@@ -23347,7 +23364,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-02T07:54:06.053Z",
+      "publishedAt": "2026-12-02T08:52:16.398Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26229,5 +26246,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-02T07:54:06.779Z"
+  "lastUpdated": "2026-12-02T08:52:17.134Z"
 }
