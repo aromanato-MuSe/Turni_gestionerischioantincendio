@@ -22260,8 +22260,13 @@
             },
             {
               "start": "13:30",
-              "end": "18:10",
+              "end": "14:30",
               "person": "GIACOMETTI FRANCESCO"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "TOMASI MAURO"
             }
           ],
           "p-1b": [
@@ -22355,8 +22360,13 @@
             },
             {
               "start": "13:00",
-              "end": "18:10",
+              "end": "14:30",
               "person": "TOMASI MAURO"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "GIACOMETTI FRANCESCO"
             }
           ],
           "p3": [
@@ -23411,7 +23421,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-03T09:50:12.644Z",
+      "publishedAt": "2026-12-03T13:36:26.544Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26310,5 +26320,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-03T09:50:13.485Z"
+  "lastUpdated": "2026-12-03T13:36:27.283Z"
 }
