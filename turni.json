@@ -22292,8 +22292,18 @@
           "p0b": [
             {
               "start": "09:40",
-              "end": "12:30",
+              "end": "10:50",
               "person": "GIACOMETTI FRANCESCO"
+            },
+            {
+              "start": "10:50",
+              "end": "12:00",
+              "person": "SIMONI EVELYN"
+            },
+            {
+              "start": "12:00",
+              "end": "12:30",
+              "person": "IVASHCHUK NINA"
             },
             {
               "start": "12:30",
@@ -22451,7 +22461,13 @@
           "ex_1795088097265_1": [],
           "ex_1795088097265_2": [],
           "ex_1795424431250": [],
-          "ex_1796115452320": [],
+          "ex_1796115452320": [
+            {
+              "start": "10:50",
+              "end": "12:30",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
           "ex_1796197953690_0": [
             {
               "start": "13:30",
@@ -23395,7 +23411,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-02T14:29:56.772Z",
+      "publishedAt": "2026-12-03T09:50:12.644Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26294,5 +26310,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-03T08:29:13.080Z"
+  "lastUpdated": "2026-12-03T09:50:13.485Z"
 }
