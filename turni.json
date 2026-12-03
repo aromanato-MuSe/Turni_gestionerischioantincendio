@@ -23632,7 +23632,8 @@
           "ex_1796050282135_80gf": [],
           "ex_1796050282135_yl4s": [],
           "ex_1796050282135_tvoc": [],
-          "ex_1796050282135_3569": []
+          "ex_1796050282135_3569": [],
+          "ex_1796285602975": []
         },
         "1": {
           "p-1a": [
@@ -23845,7 +23846,8 @@
           "ex_1796050282135_80gf": [],
           "ex_1796050282135_yl4s": [],
           "ex_1796050282135_tvoc": [],
-          "ex_1796050282135_3569": []
+          "ex_1796050282135_3569": [],
+          "ex_1796285602975": []
         },
         "2": {
           "p-1a": [
@@ -23863,13 +23865,13 @@
           "p-1b": [
             {
               "start": "09:40",
-              "end": "14:30",
-              "person": "ROCCO GIOVANNA"
+              "end": "15:30",
+              "person": "BALDO ELIO"
             },
             {
-              "start": "14:30",
+              "start": "15:30",
               "end": "18:10",
-              "person": "GIACOMETTI FRANCESCO"
+              "person": "TOMASI MAURO"
             }
           ],
           "p0a": [
@@ -23898,7 +23900,7 @@
             {
               "start": "17:00",
               "end": "18:10",
-              "person": ""
+              "person": "SIMONI EVELYN"
             }
           ],
           "p1a": [
@@ -23945,7 +23947,7 @@
             },
             {
               "start": "14:30",
-              "end": "18:10",
+              "end": "18:00",
               "person": "SANTOS NAYARA"
             }
           ],
@@ -23982,7 +23984,7 @@
             },
             {
               "start": "15:30",
-              "end": "18:10",
+              "end": "18:00",
               "person": "AGNOLETTO Michael"
             }
           ],
@@ -23990,13 +23992,13 @@
           "alb1": [
             {
               "start": "09:40",
-              "end": "15:30",
-              "person": "BALDO ELIO"
+              "end": "14:30",
+              "person": "ROCCO GIOVANNA"
             },
             {
-              "start": "15:30",
-              "end": "18:00",
-              "person": "TOMASI MAURO"
+              "start": "14:30",
+              "end": "18:10",
+              "person": "GIACOMETTI FRANCESCO"
             }
           ],
           "alb2": [
@@ -24020,7 +24022,7 @@
           ],
           "ex_1796049023018_p813": [
             {
-              "start": "19:00",
+              "start": "18:00",
               "end": "20:00",
               "person": "AGNOLETTO Michael"
             }
@@ -24070,13 +24072,7 @@
           "ex_1796049023019_e3m2": [],
           "ex_1796049023019_vg8b": [],
           "ex_1796049023019_zpup": [],
-          "ex_1796050282134_c49i": [
-            {
-              "start": "18:10",
-              "end": "19:00",
-              "person": "AGNOLETTO Michael"
-            }
-          ],
+          "ex_1796050282134_c49i": [],
           "ex_1796050282135_3e8g": [],
           "ex_1796050282135_tasa": [],
           "ex_1796050282135_ymfw": [],
@@ -24091,7 +24087,15 @@
           "ex_1796050282135_80gf": [],
           "ex_1796050282135_yl4s": [],
           "ex_1796050282135_tvoc": [],
-          "ex_1796050282135_3569": []
+          "ex_1796050282135_3569": [],
+          "ex_1796285602975": [
+            {
+              "start": "18:00",
+              "end": "18:30",
+              "person": "SANTOS NAYARA",
+              "note": "Seguire il gruppo nelle sale"
+            }
+          ]
         },
         "3": {
           "p-1a": [
@@ -24248,7 +24252,7 @@
             },
             {
               "start": "15:30",
-              "end": "18:10",
+              "end": "18:00",
               "person": "RICCIO ROSARIA"
             }
           ],
@@ -24260,6 +24264,11 @@
             }
           ],
           "ex_1796049023018_p813": [
+            {
+              "start": "18:00",
+              "end": "19:00",
+              "person": "RICCIO ROSARIA"
+            },
             {
               "start": "19:00",
               "end": "20:00",
@@ -24335,7 +24344,7 @@
             },
             {
               "start": "20:00",
-              "end": "21:00",
+              "end": "23:00",
               "person": "TRENTINI ELISABETTA"
             }
           ],
@@ -24402,9 +24411,9 @@
           ],
           "ex_1796050282135_z3o3": [
             {
-              "start": "21:00",
-              "end": "22:00",
-              "person": "TRENTINI ELISABETTA"
+              "start": "22:00",
+              "end": "23:00",
+              "person": "BUSTOS KEVIN"
             }
           ],
           "ex_1796050282135_uj7u": [
@@ -24421,7 +24430,7 @@
           ],
           "ex_1796050282135_ban9": [
             {
-              "start": "20:00",
+              "start": "19:30",
               "end": "23:00",
               "person": "DEANESI Davide"
             }
@@ -24463,23 +24472,20 @@
           ],
           "ex_1796050282135_tvoc": [
             {
-              "start": "22:00",
+              "start": "23:00",
               "end": "25:00",
-              "person": "BUSTOS KEVIN"
+              "person": "BUSTOS KEVIN",
+              "note": "Lobby e chiusura"
             }
           ],
           "ex_1796050282135_3569": [
-            {
-              "start": "22:00",
-              "end": "23:00",
-              "person": "TRENTINI ELISABETTA"
-            },
             {
               "start": "23:00",
               "end": "24:30",
               "person": "BALDO ELIO"
             }
-          ]
+          ],
+          "ex_1796285602975": []
         },
         "4": {
           "p-1a": [
@@ -24526,7 +24532,7 @@
             },
             {
               "start": "14:30",
-              "end": "18:10",
+              "end": "18:00",
               "person": "FERRETTI GIANLUCA"
             }
           ],
@@ -24649,7 +24655,7 @@
           ],
           "ex_1796049023018_p813": [
             {
-              "start": "19:00",
+              "start": "18:00",
               "end": "20:00",
               "person": "FERRETTI GIANLUCA"
             }
@@ -24720,7 +24726,8 @@
           "ex_1796050282135_80gf": [],
           "ex_1796050282135_yl4s": [],
           "ex_1796050282135_tvoc": [],
-          "ex_1796050282135_3569": []
+          "ex_1796050282135_3569": [],
+          "ex_1796285602975": []
         },
         "5": {
           "p-1a": [
@@ -24773,7 +24780,7 @@
             {
               "start": "19:10",
               "end": "20:00",
-              "person": "",
+              "person": "PASCUAL LEANDRO",
               "note": "CHIUSURA"
             }
           ],
@@ -24877,7 +24884,7 @@
             {
               "start": "09:30",
               "end": "15:30",
-              "person": "IVASHCHUK NINA"
+              "person": "FERRETTI GIANLUCA"
             },
             {
               "start": "15:30",
@@ -24955,7 +24962,8 @@
           "ex_1796050282135_80gf": [],
           "ex_1796050282135_yl4s": [],
           "ex_1796050282135_tvoc": [],
-          "ex_1796050282135_3569": []
+          "ex_1796050282135_3569": [],
+          "ex_1796285602975": []
         },
         "6": {
           "p-1a": [
@@ -25178,7 +25186,8 @@
           "ex_1796050282135_80gf": [],
           "ex_1796050282135_yl4s": [],
           "ex_1796050282135_tvoc": [],
-          "ex_1796050282135_3569": []
+          "ex_1796050282135_3569": [],
+          "ex_1796285602975": []
         },
         "_edited": {
           "0": {
@@ -25335,7 +25344,8 @@
             "ex_1796050282135_80gf": true,
             "ex_1796050282135_yl4s": true,
             "ex_1796050282135_tvoc": true,
-            "ex_1796050282135_3569": true
+            "ex_1796050282135_3569": true,
+            "ex_1796285602975": true
           },
           "3": {
             "ex_1796049023017_wiwd": true,
@@ -25791,19 +25801,26 @@
             "type": "extra",
             "area": "p-1, p0 e p+1",
             "event": "Circolo Dipendenti Cassa Centrale Banca di Trento"
+          },
+          {
+            "id": "ex_1796285602975",
+            "label": "Evento MuSe   - compleanno",
+            "type": "extra",
+            "area": "Evento MuSe   - compleanno",
+            "event": "Evento MuSe   - compleanno"
           }
         ],
         "_dayNotes": {
           "0": "Referente ufficio: Karlotta\nReferente antincendio: Campanella",
-          "1": "Referente ufficio: Karlotta\nReferente antincendio:",
-          "2": "Referente ufficio: Karlotta\nReferente antincendio:",
-          "3": "Referente ufficio: Karlotta\nReferente antincendio:",
-          "4": "Referente ufficio: Karlotta\nReferente antincendio:",
+          "1": "Referente ufficio: Karlotta\nReferente antincendio: \nTomasi 9.30-13.30 \nBaldo 14.30-19.10",
+          "2": "Referente ufficio: Karlotta\nReferente antincendio: \nBaldo 9.30-14.30\nFerretti 14.30-18.10",
+          "3": "Referente ufficio: Karlotta\nReferente antincendio:\n9.30-14.30 Campanella\n14.30-18.10 Baldo",
+          "4": "Referente ufficio: Karlotta\nReferente antincendio:\n9.30-14.30 Tomasi\n14.30-18.10 Ferretti",
           "5": "Referente ufficio: Karlotta\nReferente antincendio: Campanella",
           "6": "Referente ufficio: Karlotta\nReferente antincendio: Ferretti"
         }
       },
-      "publishedAt": "2026-11-30T15:03:41.391Z",
+      "publishedAt": "2026-12-03T08:29:12.379Z",
       "publishedBy": "Andrea"
     }
   },
@@ -26277,5 +26294,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-02T14:29:57.529Z"
+  "lastUpdated": "2026-12-03T08:29:13.080Z"
 }
