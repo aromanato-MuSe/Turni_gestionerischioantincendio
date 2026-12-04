@@ -22716,9 +22716,9 @@
           "ex_1795424431250": [],
           "ex_1796115452320": [
             {
-              "start": "09:40",
-              "end": "",
-              "person": ""
+              "start": "15:30",
+              "end": "16:00",
+              "person": "PASCUAL LEANDRO"
             }
           ],
           "ex_1796197953690_0": [],
@@ -23265,7 +23265,8 @@
             "p1b": true,
             "alb2": true,
             "p3": true,
-            "ref": true
+            "ref": true,
+            "ex_1796115452320": true
           },
           "5": {
             "alb0b": true,
@@ -23447,7 +23448,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-04T08:57:48.374Z",
+      "publishedAt": "2026-12-04T14:57:32.125Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26346,5 +26347,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-04T08:57:49.028Z"
+  "lastUpdated": "2026-12-04T14:57:32.888Z"
 }
