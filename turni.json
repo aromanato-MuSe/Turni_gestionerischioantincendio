@@ -22571,9 +22571,14 @@
           ],
           "p1b": [
             {
-              "start": "09:40",
-              "end": "15:30",
+              "start": "10:30",
+              "end": "13:30",
               "person": "PASCUAL LEANDRO"
+            },
+            {
+              "start": "13:30",
+              "end": "15:30",
+              "person": "MICHELETTI LORENZO"
             },
             {
               "start": "15:30",
@@ -22595,12 +22600,22 @@
           ],
           "p2b": [
             {
-              "start": "09:40",
+              "start": "9:40",
+              "end": "10:30",
+              "person": "ROMANATO ANDREA"
+            },
+            {
+              "start": "10:30",
               "end": "13:30",
               "person": "AGNOLETTO Michael"
             },
             {
               "start": "13:30",
+              "end": "15:30",
+              "person": "PASCUAL LEANDRO"
+            },
+            {
+              "start": "15:30",
               "end": "18:10",
               "person": "MICHELETTI LORENZO"
             }
@@ -22694,7 +22709,13 @@
           "ex_1795088097265_1": [],
           "ex_1795088097265_2": [],
           "ex_1795424431250": [],
-          "ex_1796115452320": [],
+          "ex_1796115452320": [
+            {
+              "start": "09:40",
+              "end": "",
+              "person": ""
+            }
+          ],
           "ex_1796197953690_0": [],
           "ex_1796197953690_1": [],
           "ex_1796197953690_2": [],
@@ -23421,7 +23442,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-03T13:36:26.544Z",
+      "publishedAt": "2026-12-04T08:54:24.951Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26320,5 +26341,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-03T13:36:27.283Z"
+  "lastUpdated": "2026-12-04T08:54:25.644Z"
 }
