@@ -22528,8 +22528,13 @@
             },
             {
               "start": "14:30",
-              "end": "18:10",
+              "end": "16:45",
               "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "16:45",
+              "end": "18:10",
+              "person": "BUSTOS KEVIN"
             }
           ],
           "p0a": [
@@ -22540,8 +22545,13 @@
             },
             {
               "start": "13:30",
-              "end": "18:10",
+              "end": "16:45",
               "person": "BUSTOS KEVIN"
+            },
+            {
+              "start": "16:45",
+              "end": "18:10",
+              "person": "ELHALI MANAR"
             }
           ],
           "p0b": [
@@ -23448,7 +23458,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-04T14:57:32.125Z",
+      "publishedAt": "2026-12-04T16:15:39.786Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26347,5 +26357,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-04T14:57:32.888Z"
+  "lastUpdated": "2026-12-04T16:15:40.642Z"
 }
