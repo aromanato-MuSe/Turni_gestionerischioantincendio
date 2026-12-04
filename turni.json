@@ -22571,6 +22571,11 @@
           ],
           "p1b": [
             {
+              "start": "9:40",
+              "end": "10:30",
+              "person": "AGNOLETTO Michael"
+            },
+            {
               "start": "10:30",
               "end": "13:30",
               "person": "PASCUAL LEANDRO"
@@ -23442,7 +23447,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-04T08:54:24.951Z",
+      "publishedAt": "2026-12-04T08:57:48.374Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26341,5 +26346,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-04T08:54:25.644Z"
+  "lastUpdated": "2026-12-04T08:57:49.028Z"
 }
