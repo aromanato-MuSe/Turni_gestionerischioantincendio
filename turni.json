@@ -22800,8 +22800,13 @@
           "p1b": [
             {
               "start": "09:40",
+              "end": "14:30",
+              "person": "COMPER SIMONE"
+            },
+            {
+              "start": "14:30",
               "end": "15:30",
-              "person": "FIKRI Mohamed"
+              "person": "CAMPANELLA ILARIA"
             },
             {
               "start": "15:30",
@@ -22813,7 +22818,7 @@
             {
               "start": "09:40",
               "end": "14:30",
-              "person": "COMPER SIMONE"
+              "person": "ROMANATO ANDREA"
             },
             {
               "start": "14:30",
@@ -23458,7 +23463,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-04T16:15:39.786Z",
+      "publishedAt": "2026-12-05T08:32:40.928Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26357,5 +26362,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-04T16:15:40.642Z"
+  "lastUpdated": "2026-12-05T08:32:41.705Z"
 }
