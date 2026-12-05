@@ -23029,7 +23029,7 @@
             {
               "start": "09:40",
               "end": "14:30",
-              "person": "FIKRI Mohamed"
+              "person": "MONTEMURRO Alessio"
             },
             {
               "start": "14:30",
@@ -23473,8 +23473,8 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-05T12:33:07.991Z",
-      "publishedFrom": "mobile"
+      "publishedAt": "2026-12-05T15:42:34.783Z",
+      "publishedBy": "Andrea"
     },
     "2026-W50": {
       "schedule": {
@@ -26372,5 +26372,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-05T12:33:08.002Z"
+  "lastUpdated": "2026-12-05T15:42:35.297Z"
 }
