@@ -22806,7 +22806,7 @@
             {
               "start": "14:30",
               "end": "15:30",
-              "person": "CAMPANELLA ILARIA"
+              "person": "SANTOS NAYARA"
             },
             {
               "start": "15:30",
@@ -22817,8 +22817,18 @@
           "p2a": [
             {
               "start": "09:40",
-              "end": "14:30",
+              "end": "11:00",
               "person": "ROMANATO ANDREA"
+            },
+            {
+              "start": "11:00",
+              "end": "14:00",
+              "person": "CAMPANELLA ILARIA"
+            },
+            {
+              "start": "14:00",
+              "end": "14:30",
+              "person": "SANTOS NAYARA"
             },
             {
               "start": "14:30",
@@ -22865,11 +22875,11 @@
           "ref": [
             {
               "start": "09:40",
-              "end": "14:30",
+              "end": "11:00",
               "person": "CAMPANELLA ILARIA"
             },
             {
-              "start": "15:30",
+              "start": "15:00",
               "end": "19:10",
               "person": "CAMPANELLA ILARIA"
             }
@@ -23463,7 +23473,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-05T08:32:40.928Z",
+      "publishedAt": "2026-12-05T09:14:30.915Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26362,5 +26372,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-05T08:32:41.705Z"
+  "lastUpdated": "2026-12-05T09:14:31.633Z"
 }
