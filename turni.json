@@ -23076,8 +23076,13 @@
           "p3": [
             {
               "start": "09:40",
-              "end": "13:30",
+              "end": "13:00",
               "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "13:00",
+              "end": "13:30",
+              "person": "TOMASI MAURO"
             },
             {
               "start": "13:30",
@@ -23100,6 +23105,11 @@
           "ref": [
             {
               "start": "09:40",
+              "end": "13:00",
+              "person": "TOMASI MAURO"
+            },
+            {
+              "start": "13:30",
               "end": "14:30",
               "person": "TOMASI MAURO"
             },
@@ -23473,7 +23483,7 @@
           "6": "REFERENTE UFFICIO: Andrea\n\nREFERENTE ANTINCENDIO: Tomasi Mauro"
         }
       },
-      "publishedAt": "2026-12-05T15:42:34.783Z",
+      "publishedAt": "2026-12-06T09:34:06.495Z",
       "publishedBy": "Andrea"
     },
     "2026-W50": {
@@ -26372,5 +26382,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-06T08:19:19.816Z"
+  "lastUpdated": "2026-12-06T09:34:07.119Z"
 }
