@@ -25920,6 +25920,2351 @@
       },
       "publishedAt": "2026-12-07T13:34:29.769Z",
       "publishedBy": "Andrea"
+    },
+    "2026-W51": {
+      "schedule": {
+        "0": {
+          "p-1a": [],
+          "p-1b": [],
+          "p0a": [],
+          "p0b": [],
+          "p1a": [],
+          "p1b": [],
+          "p2a": [],
+          "p2b": [],
+          "p3": [],
+          "p4": [],
+          "ref": [],
+          "alb0a": [],
+          "alb0b": [],
+          "alb1": [],
+          "alb2": [],
+          "ex_1796303613347_rcv1": [
+            {
+              "start": "10:00",
+              "end": "13:30",
+              "person": "CUSCITO ANGELO"
+            },
+            {
+              "start": "13:30",
+              "end": "14:30",
+              "person": "SANTOS NAYARA"
+            }
+          ],
+          "ex_1796303613347_l06r": [
+            {
+              "start": "10:00",
+              "end": "14:30",
+              "person": "ROCCO GIOVANNA"
+            }
+          ],
+          "ex_1796303613347_jhr7": [
+            {
+              "start": "10:00",
+              "end": "13:00",
+              "person": "SILVESTRI DARIO"
+            },
+            {
+              "start": "13:00",
+              "end": "14:30",
+              "person": "NARDELLI ANNA MARIA"
+            }
+          ],
+          "ex_1796303613347_9ojz": [
+            {
+              "start": "10:00",
+              "end": "14:30",
+              "person": "IVASHCHUK NINA"
+            }
+          ],
+          "ex_1796303613347_8eue": [
+            {
+              "start": "14:30",
+              "end": "19:00",
+              "person": "NARDELLI ANNA MARIA"
+            },
+            {
+              "start": "14:30",
+              "end": "19:00",
+              "person": "SANTOS NAYARA"
+            }
+          ],
+          "ex_1796303613347_wu11": [
+            {
+              "start": "14:30",
+              "end": "19:00",
+              "person": "LIMONTA YESIEL"
+            },
+            {
+              "start": "14:30",
+              "end": "19:00",
+              "person": "CUSCITO ANGELO"
+            }
+          ],
+          "ex_1796303613347_bz3p": [
+            {
+              "start": "14:30",
+              "end": "19:00",
+              "person": "AGNOLETTO Michael"
+            },
+            {
+              "start": "14:30",
+              "end": "19:00",
+              "person": "BUSTOS KEVIN"
+            }
+          ],
+          "ex_1796303613347_bs8w": [
+            {
+              "start": "14:30",
+              "end": "19:00",
+              "person": "TRENTINI ELISABETTA"
+            },
+            {
+              "start": "14:30",
+              "end": "19:00",
+              "person": "FIKRI Mohamed"
+            }
+          ],
+          "ex_1796303613347_8tbo": [
+            {
+              "start": "14:30",
+              "end": "19:00",
+              "person": "BUTT Adeel"
+            }
+          ],
+          "ex_1796303613347_pqhq": [
+            {
+              "start": "09:00",
+              "end": "10:00",
+              "person": "ROCCO GIOVANNA"
+            }
+          ],
+          "ex_1796303613347_kxfy": [
+            {
+              "start": "09:00",
+              "end": "09:30",
+              "person": "SILVESTRI DARIO"
+            }
+          ],
+          "ex_1796303613348_koxu": [
+            {
+              "start": "13:00",
+              "end": "15:00",
+              "person": "SILVESTRI DARIO"
+            }
+          ],
+          "ex_1796303613348_y5ef": [],
+          "ex_1796303613348_btd3": [],
+          "ex_1796303613348_0p1m": [],
+          "ex_1796303613348_7wsg": [],
+          "ex_1796303613348_kyda": [],
+          "ex_1796303613348_a2q1": [],
+          "ex_1796303613348_wjdo": [],
+          "ex_1796303613348_iset": [],
+          "ex_1796303613348_m8e0": [],
+          "ex_1796303613348_kl03": [],
+          "ex_1796303613348_amv4": [],
+          "ex_1796303613348_f4de": [],
+          "ex_1796303613348_o600": [],
+          "ex_1796303613349_jrc3": [],
+          "ex_1796303613349_xq4m": [],
+          "ex_1796303613349_1c9o": [],
+          "ex_1796303613349_dro1": [],
+          "ex_1796303613349_wf3p": [],
+          "ex_1796303613349_1k1u": [],
+          "ex_1796304063975": [
+            {
+              "start": "14:30",
+              "end": "19:00",
+              "person": "CARIA ALBERTO"
+            }
+          ],
+          "ex_1796377505585_y3h5": [
+            {
+              "start": "19:00",
+              "end": "19:30",
+              "person": "LIMONTA YESIEL"
+            },
+            {
+              "start": "19:30",
+              "end": "21:00",
+              "person": "AGNOLETTO Michael"
+            }
+          ],
+          "ex_1796377505585_0ii8": [
+            {
+              "start": "19:00",
+              "end": "19:30",
+              "person": "BUSTOS KEVIN"
+            },
+            {
+              "start": "19:30",
+              "end": "21:00",
+              "person": "CUSCITO ANGELO"
+            }
+          ],
+          "ex_1796377505585_m91t": [
+            {
+              "start": "19:00",
+              "end": "19:30",
+              "person": "TRENTINI ELISABETTA"
+            },
+            {
+              "start": "19:30",
+              "end": "21:00",
+              "person": "BUTT Adeel"
+            }
+          ],
+          "ex_1796377505585_3jkp": [
+            {
+              "start": "19:00",
+              "end": "20:00",
+              "person": "FIKRI Mohamed"
+            },
+            {
+              "start": "20:00",
+              "end": "22:00",
+              "person": "CARIA ALBERTO"
+            }
+          ],
+          "ex_1796650851188": []
+        },
+        "1": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "PASCUAL LEANDRO"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "15:10",
+              "person": "SILVESTRI DARIO"
+            },
+            {
+              "start": "15:10",
+              "end": "18:10",
+              "person": "CUSCITO ANGELO"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "IVASHCHUK NINA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "RICCIO ROSARIA"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "PASCUAL LEANDRO"
+            },
+            {
+              "start": "12:30",
+              "end": "18:10",
+              "person": "KHAN IJAZ"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "CAMPANELLA ILARIA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "MICHELETTI LORENZO"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "SANTOS NAYARA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "FERRETTI GIANLUCA"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "12:10",
+              "person": "BALDO ELIO"
+            },
+            {
+              "start": "12:10",
+              "end": "18:10",
+              "person": "GAETANO MICHELANGELO"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "RICCIO ROSARIA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "BUTT Adeel"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "13:10",
+              "person": "TOMASI MAURO"
+            },
+            {
+              "start": "13:10",
+              "end": "18:10",
+              "person": "BALDO ELIO"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "GIACOMETTI FRANCESCO"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "CARIA ALBERTO"
+            }
+          ],
+          "ref": [],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "14:30",
+              "person": "ROCCO GIOVANNA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "CAMPANELLA ILARIA"
+            }
+          ],
+          "alb0b": [],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "14:10",
+              "person": "CUSCITO ANGELO"
+            },
+            {
+              "start": "14:10",
+              "end": "18:10",
+              "person": "TOMASI MAURO"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "LIMONTA YESIEL"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
+          "ex_1796303613348_y5ef": [
+            {
+              "start": "09:00",
+              "end": "09:30",
+              "person": "RICCIO ROSARIA"
+            }
+          ],
+          "ex_1796303613348_btd3": [
+            {
+              "start": "18:00",
+              "end": "18:30",
+              "person": "KHAN IJAZ"
+            }
+          ],
+          "ex_1796303613348_0p1m": [
+            {
+              "start": "18:10",
+              "end": "19:00",
+              "person": "BUTT Adeel"
+            },
+            {
+              "start": "19:00",
+              "end": "22:00",
+              "person": "CARIA ALBERTO"
+            }
+          ],
+          "ex_1796303613347_rcv1": [],
+          "ex_1796303613347_l06r": [],
+          "ex_1796303613347_jhr7": [],
+          "ex_1796303613347_9ojz": [],
+          "ex_1796303613347_8eue": [],
+          "ex_1796303613347_wu11": [],
+          "ex_1796303613347_bz3p": [],
+          "ex_1796303613347_bs8w": [],
+          "ex_1796303613347_8tbo": [],
+          "ex_1796303613347_pqhq": [],
+          "ex_1796303613347_kxfy": [],
+          "ex_1796303613348_koxu": [],
+          "ex_1796303613348_7wsg": [],
+          "ex_1796303613348_kyda": [],
+          "ex_1796303613348_a2q1": [],
+          "ex_1796303613348_wjdo": [],
+          "ex_1796303613348_iset": [],
+          "ex_1796303613348_m8e0": [],
+          "ex_1796303613348_kl03": [],
+          "ex_1796303613348_amv4": [],
+          "ex_1796303613348_f4de": [],
+          "ex_1796303613348_o600": [],
+          "ex_1796303613349_jrc3": [],
+          "ex_1796303613349_xq4m": [],
+          "ex_1796303613349_1c9o": [],
+          "ex_1796303613349_dro1": [],
+          "ex_1796303613349_wf3p": [],
+          "ex_1796303613349_1k1u": [],
+          "ex_1796304063975": [],
+          "ex_1796377505585_y3h5": [],
+          "ex_1796377505585_0ii8": [],
+          "ex_1796377505585_m91t": [],
+          "ex_1796377505585_3jkp": [],
+          "ex_1796650851188": []
+        },
+        "2": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "KHAN IJAZ"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "FIKRI Mohamed"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "PASCUAL LEANDRO"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "TOMASI MAURO"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "RICCIO ROSARIA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "HOSNI NAOUFAL"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "ROCCO GIOVANNA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "FERRETTI GIANLUCA"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "SANTOS NAYARA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "BUSTOS KEVIN"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "FIKRI Mohamed"
+            },
+            {
+              "start": "12:30",
+              "end": "18:10",
+              "person": "BALDO ELIO"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "BUSTOS KEVIN"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "ANGELI GABRIELE"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "TOMASI MAURO"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "RICCIO ROSARIA"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "CAMPANELLA ILARIA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "KHAN IJAZ"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "14:00",
+              "person": "TRENTINI ELISABETTA"
+            },
+            {
+              "start": "14:00",
+              "end": "18:10",
+              "person": "LIMONTA YESIEL"
+            }
+          ],
+          "ref": [],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "15:30",
+              "person": "GAETANO MICHELANGELO"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "SIMONI EVELYN"
+            }
+          ],
+          "alb0b": [],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "SILVESTRI DARIO"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "CAMPANELLA ILARIA"
+            }
+          ],
+          "ex_1796303613348_7wsg": [
+            {
+              "start": "09:00",
+              "end": "09:30",
+              "person": "RICCIO ROSARIA"
+            }
+          ],
+          "ex_1796303613348_kyda": [
+            {
+              "start": "09:00",
+              "end": "09:30",
+              "person": "ROCCO GIOVANNA"
+            }
+          ],
+          "ex_1796303613348_a2q1": [
+            {
+              "start": "09:00",
+              "end": "09:30",
+              "person": "TRENTINI ELISABETTA"
+            }
+          ],
+          "ex_1796303613348_wjdo": [
+            {
+              "start": "18:10",
+              "end": "20:00",
+              "person": "RICCIO ROSARIA"
+            }
+          ],
+          "ex_1796303613348_iset": [
+            {
+              "start": "18:30",
+              "end": "19:00",
+              "person": "ANGELI GABRIELE"
+            },
+            {
+              "start": "19:00",
+              "end": "25:00",
+              "person": "LIMONTA YESIEL"
+            }
+          ],
+          "ex_1796303613348_m8e0": [
+            {
+              "start": "18:30",
+              "end": "24:00",
+              "person": "MONTEMURRO Alessio"
+            }
+          ],
+          "ex_1796303613348_kl03": [
+            {
+              "start": "18:30",
+              "end": "19:00",
+              "person": "HOSNI NAOUFAL"
+            },
+            {
+              "start": "19:00",
+              "end": "24:00",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
+          "ex_1796303613348_amv4": [
+            {
+              "start": "18:30",
+              "end": "19:00",
+              "person": "KHAN IJAZ"
+            },
+            {
+              "start": "19:00",
+              "end": "23:00",
+              "person": "TOMASI MAURO"
+            }
+          ],
+          "ex_1796303613347_rcv1": [],
+          "ex_1796303613347_l06r": [],
+          "ex_1796303613347_jhr7": [],
+          "ex_1796303613347_9ojz": [],
+          "ex_1796303613347_8eue": [],
+          "ex_1796303613347_wu11": [],
+          "ex_1796303613347_bz3p": [],
+          "ex_1796303613347_bs8w": [],
+          "ex_1796303613347_8tbo": [],
+          "ex_1796303613347_pqhq": [],
+          "ex_1796303613347_kxfy": [],
+          "ex_1796303613348_koxu": [],
+          "ex_1796303613348_y5ef": [],
+          "ex_1796303613348_btd3": [],
+          "ex_1796303613348_0p1m": [],
+          "ex_1796303613348_f4de": [],
+          "ex_1796303613348_o600": [],
+          "ex_1796303613349_jrc3": [],
+          "ex_1796303613349_xq4m": [],
+          "ex_1796303613349_1c9o": [],
+          "ex_1796303613349_dro1": [],
+          "ex_1796303613349_wf3p": [],
+          "ex_1796303613349_1k1u": [],
+          "ex_1796304063975": [],
+          "ex_1796377505585_y3h5": [],
+          "ex_1796377505585_0ii8": [],
+          "ex_1796377505585_m91t": [],
+          "ex_1796377505585_3jkp": [],
+          "ex_1796650851188": []
+        },
+        "3": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "SANTOS NAYARA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "HOSNI NAOUFAL"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "BUFFA Francesco"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "ROCCO GIOVANNA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "CAMPANELLA ILARIA"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "SIMONI EVELYN"
+            },
+            {
+              "start": "12:30",
+              "end": "18:10",
+              "person": "FIKRI Mohamed"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "SILVESTRI DARIO"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "RICCIO ROSARIA"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "NARDELLI ANNA MARIA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "FERRETTI GIANLUCA"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "10:30",
+              "person": "SARTORI CAMILLA"
+            },
+            {
+              "start": "10:30",
+              "end": "14:00",
+              "person": "TOMASI MAURO"
+            },
+            {
+              "start": "14:00",
+              "end": "18:10",
+              "person": "ORANGIFARD NIMA"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "CAMPANELLA ILARIA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "12:10",
+              "person": "KHAN IJAZ"
+            },
+            {
+              "start": "12:10",
+              "end": "18:10",
+              "person": "GAETANO MICHELANGELO"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "RICCIO ROSARIA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "COMPER SIMONE"
+            }
+          ],
+          "ref": [],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "13:30",
+              "person": "COMPER SIMONE"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "MICHELETTI LORENZO"
+            }
+          ],
+          "alb0b": [],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "15:00",
+              "person": "TRENTINI ELISABETTA"
+            },
+            {
+              "start": "15:00",
+              "end": "18:10",
+              "person": "TOMASI MAURO"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "13:00",
+              "person": "ORANGIFARD NIMA"
+            },
+            {
+              "start": "13:00",
+              "end": "18:10",
+              "person": "KHAN IJAZ"
+            }
+          ],
+          "ex_1796303613348_7wsg": [
+            {
+              "start": "09:00",
+              "end": "09:30",
+              "person": "COMPER SIMONE"
+            }
+          ],
+          "ex_1796303613348_kyda": [
+            {
+              "start": "09:00",
+              "end": "09:30",
+              "person": "ROCCO GIOVANNA"
+            }
+          ],
+          "ex_1796303613348_a2q1": [
+            {
+              "start": "18:10",
+              "end": "19:30",
+              "person": "SIMONI EVELYN"
+            }
+          ],
+          "ex_1796303613348_btd3": [
+            {
+              "start": "18:00",
+              "end": "18:30",
+              "person": "GAETANO MICHELANGELO"
+            }
+          ],
+          "ex_1796303613348_f4de": [
+            {
+              "start": "18:10",
+              "end": "19:00",
+              "person": "CAMPANELLA ILARIA"
+            },
+            {
+              "start": "19:00",
+              "end": "21:00",
+              "person": "ORANGIFARD NIMA"
+            },
+            {
+              "start": "21:00",
+              "end": "25:00",
+              "person": "DEANESI Davide"
+            }
+          ],
+          "ex_1796303613348_o600": [
+            {
+              "start": "18:10",
+              "end": "19:00",
+              "person": "GIACOMETTI FRANCESCO"
+            },
+            {
+              "start": "19:00",
+              "end": "22:00",
+              "person": "RICCIO ROSARIA"
+            }
+          ],
+          "ex_1796303613347_rcv1": [],
+          "ex_1796303613347_l06r": [],
+          "ex_1796303613347_jhr7": [],
+          "ex_1796303613347_9ojz": [],
+          "ex_1796303613347_8eue": [],
+          "ex_1796303613347_wu11": [],
+          "ex_1796303613347_bz3p": [],
+          "ex_1796303613347_bs8w": [],
+          "ex_1796303613347_8tbo": [],
+          "ex_1796303613347_pqhq": [],
+          "ex_1796303613347_kxfy": [],
+          "ex_1796303613348_koxu": [],
+          "ex_1796303613348_y5ef": [],
+          "ex_1796303613348_0p1m": [],
+          "ex_1796303613348_wjdo": [],
+          "ex_1796303613348_iset": [],
+          "ex_1796303613348_m8e0": [],
+          "ex_1796303613348_kl03": [],
+          "ex_1796303613348_amv4": [],
+          "ex_1796303613349_jrc3": [],
+          "ex_1796303613349_xq4m": [],
+          "ex_1796303613349_1c9o": [],
+          "ex_1796303613349_dro1": [],
+          "ex_1796303613349_wf3p": [],
+          "ex_1796303613349_1k1u": [],
+          "ex_1796304063975": [],
+          "ex_1796377505585_y3h5": [],
+          "ex_1796377505585_0ii8": [],
+          "ex_1796377505585_m91t": [],
+          "ex_1796377505585_3jkp": [],
+          "ex_1796650851188": []
+        },
+        "4": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "TOMASI MAURO"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "FIKRI Mohamed"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "GAETANO MICHELANGELO"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "FERRETTI GIANLUCA"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "LOSS Francesca"
+            },
+            {
+              "start": "14:30",
+              "end": "17:00",
+              "person": "MOTTER MICHELE"
+            },
+            {
+              "start": "17:00",
+              "end": "18:10",
+              "person": "ELHALI MANAR"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "NARDELLI ANNA MARIA"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "BUFFA Francesco"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "BELIOUS AYA"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "COMPER SIMONE"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "TOMASI MAURO"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "NARDELLI ANNA MARIA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "PASCUAL LEANDRO"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "AGNOLETTO Michael"
+            },
+            {
+              "start": "12:30",
+              "end": "14:30",
+              "person": "MARCHETTI NANCY"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "RICCIO ROSARIA"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "ELHALI MANAR"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "MARCHETTI NANCY"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "CUSCITO ANGELO"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "LIMONTA YESIEL"
+            }
+          ],
+          "ref": [],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "13:30",
+              "person": "LIMONTA YESIEL"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "AGNOLETTO Michael"
+            }
+          ],
+          "alb0b": [],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "RICCIO ROSARIA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "HOSNI NAOUFAL"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "KHAN IJAZ"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "CUSCITO ANGELO"
+            }
+          ],
+          "ex_1796303613349_jrc3": [
+            {
+              "start": "17:00",
+              "end": "19:00",
+              "person": "MOTTER MICHELE"
+            },
+            {
+              "start": "19:00",
+              "end": "23:00",
+              "person": "TOMASI MAURO"
+            }
+          ],
+          "ex_1796303613349_xq4m": [
+            {
+              "start": "17:00",
+              "end": "21:00",
+              "person": "BUSTOS KEVIN"
+            },
+            {
+              "start": "21:00",
+              "end": "25:00",
+              "person": "DEANESI Davide"
+            }
+          ],
+          "ex_1796303613349_1c9o": [
+            {
+              "start": "18:10",
+              "end": "18:30",
+              "person": "RICCIO ROSARIA"
+            },
+            {
+              "start": "18:30",
+              "end": "24:30",
+              "person": "TRENTINI ELISABETTA"
+            }
+          ],
+          "ex_1796303613349_dro1": [
+            {
+              "start": "18:10",
+              "end": "18:30",
+              "person": "NARDELLI ANNA MARIA"
+            },
+            {
+              "start": "18:30",
+              "end": "24:30",
+              "person": "ANGELI GABRIELE"
+            }
+          ],
+          "ex_1796303613349_wf3p": [
+            {
+              "start": "18:10",
+              "end": "18:30",
+              "person": "FIKRI Mohamed"
+            },
+            {
+              "start": "18:30",
+              "end": "24:00",
+              "person": "BUFFA Francesco"
+            }
+          ],
+          "ex_1796303613347_rcv1": [],
+          "ex_1796303613347_l06r": [],
+          "ex_1796303613347_jhr7": [],
+          "ex_1796303613347_9ojz": [],
+          "ex_1796303613347_8eue": [],
+          "ex_1796303613347_wu11": [],
+          "ex_1796303613347_bz3p": [],
+          "ex_1796303613347_bs8w": [],
+          "ex_1796303613347_8tbo": [],
+          "ex_1796303613347_pqhq": [],
+          "ex_1796303613347_kxfy": [],
+          "ex_1796303613348_koxu": [],
+          "ex_1796303613348_y5ef": [],
+          "ex_1796303613348_btd3": [],
+          "ex_1796303613348_0p1m": [],
+          "ex_1796303613348_7wsg": [
+            {
+              "start": "09:00",
+              "end": "09:30",
+              "person": "NARDELLI ANNA MARIA"
+            }
+          ],
+          "ex_1796303613348_kyda": [],
+          "ex_1796303613348_a2q1": [],
+          "ex_1796303613348_wjdo": [],
+          "ex_1796303613348_iset": [],
+          "ex_1796303613348_m8e0": [],
+          "ex_1796303613348_kl03": [],
+          "ex_1796303613348_amv4": [],
+          "ex_1796303613348_f4de": [],
+          "ex_1796303613348_o600": [],
+          "ex_1796303613349_1k1u": [],
+          "ex_1796304063975": [],
+          "ex_1796377505585_y3h5": [],
+          "ex_1796377505585_0ii8": [],
+          "ex_1796377505585_m91t": [],
+          "ex_1796377505585_3jkp": [],
+          "ex_1796650851188": []
+        },
+        "5": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "AGNOLETTO Michael"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "COMPER SIMONE"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "CUSCITO ANGELO"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "SANTOS NAYARA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "CARIA ALBERTO"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "15:10",
+              "person": "BALDO ELIO"
+            },
+            {
+              "start": "15:10",
+              "end": "19:10",
+              "person": "CAMPANELLA ILARIA"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "MOTTER MICHELE"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "MICHELETTI LORENZO"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "ORANGIFARD NIMA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "ANGELI GABRIELE"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "13:10",
+              "person": "PUSCEDDU ERNESTO"
+            },
+            {
+              "start": "13:10",
+              "end": "19:10",
+              "person": "GAETANO MICHELANGELO"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "SILVESTRI DARIO"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "MOTTER MICHELE"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "CUSCITO ANGELO"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "BELIOUS AYA"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "PASCUAL LEANDRO"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "ORANGIFARD NIMA"
+            }
+          ],
+          "ref": [
+            {
+              "start": "09:30",
+              "end": "19:10",
+              "person": "FERRETTI GIANLUCA"
+            }
+          ],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "15:30",
+              "person": "GIACOMOZZI GRAZIELLA"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "PASCUAL LEANDRO"
+            }
+          ],
+          "alb0b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "GIACOMETTI FRANCESCO"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "MARCHETTI NANCY"
+            }
+          ],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "14:10",
+              "person": "CAMPANELLA ILARIA"
+            },
+            {
+              "start": "14:10",
+              "end": "19:10",
+              "person": "PUSCEDDU ERNESTO"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "IVASHCHUK NINA"
+            },
+            {
+              "start": "12:30",
+              "end": "13:30",
+              "person": "BUTT Adeel"
+            },
+            {
+              "start": "13:30",
+              "end": "14:00",
+              "person": "SANTOS NAYARA"
+            },
+            {
+              "start": "14:00",
+              "end": "19:10",
+              "person": "BUTT Adeel"
+            }
+          ],
+          "ex_1796303613349_1k1u": [
+            {
+              "start": "19:10",
+              "end": "19:30",
+              "person": "CARIA ALBERTO"
+            },
+            {
+              "start": "19:30",
+              "end": "21:00",
+              "person": "PASCUAL LEANDRO"
+            }
+          ],
+          "ex_1796303613347_rcv1": [],
+          "ex_1796303613347_l06r": [],
+          "ex_1796303613347_jhr7": [],
+          "ex_1796303613347_9ojz": [],
+          "ex_1796303613347_8eue": [],
+          "ex_1796303613347_wu11": [],
+          "ex_1796303613347_bz3p": [],
+          "ex_1796303613347_bs8w": [],
+          "ex_1796303613347_8tbo": [],
+          "ex_1796303613347_pqhq": [],
+          "ex_1796303613347_kxfy": [],
+          "ex_1796303613348_koxu": [],
+          "ex_1796303613348_y5ef": [],
+          "ex_1796303613348_btd3": [],
+          "ex_1796303613348_0p1m": [],
+          "ex_1796303613348_7wsg": [],
+          "ex_1796303613348_kyda": [],
+          "ex_1796303613348_a2q1": [],
+          "ex_1796303613348_wjdo": [],
+          "ex_1796303613348_iset": [],
+          "ex_1796303613348_m8e0": [],
+          "ex_1796303613348_kl03": [],
+          "ex_1796303613348_amv4": [],
+          "ex_1796303613348_f4de": [],
+          "ex_1796303613348_o600": [],
+          "ex_1796303613349_jrc3": [],
+          "ex_1796303613349_xq4m": [],
+          "ex_1796303613349_1c9o": [],
+          "ex_1796303613349_dro1": [],
+          "ex_1796303613349_wf3p": [],
+          "ex_1796304063975": [],
+          "ex_1796377505585_y3h5": [],
+          "ex_1796377505585_0ii8": [],
+          "ex_1796377505585_m91t": [],
+          "ex_1796377505585_3jkp": [],
+          "ex_1796650851188": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "MARCHETTI NANCY"
+            }
+          ]
+        },
+        "6": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "MARCHETTI NANCY"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "ANGELI GABRIELE"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "LIMONTA YESIEL"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "MICHELETTI LORENZO"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "SANTOS NAYARA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "AGNOLETTO Michael"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "GIACOMETTI FRANCESCO"
+            },
+            {
+              "start": "14:30",
+              "end": "20:00",
+              "person": "ORANGIFARD NIMA",
+              "note": "CHIUSURA"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "CAMPANELLA ILARIA"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "PUSCEDDU ERNESTO"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "NARDELLI ANNA MARIA"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "MOTTER MICHELE"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "ORANGIFARD NIMA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "BELIOUS AYA"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "PUSCEDDU ERNESTO"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "COMPER SIMONE"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "PASCUAL LEANDRO"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "MARCHETTI NANCY"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "LOSS Francesca"
+            },
+            {
+              "start": "12:30",
+              "end": "13:30",
+              "person": "BUTT Adeel"
+            },
+            {
+              "start": "13:30",
+              "end": "14:00",
+              "person": "SANTOS NAYARA"
+            },
+            {
+              "start": "14:00",
+              "end": "19:10",
+              "person": "BUTT Adeel"
+            }
+          ],
+          "ref": [
+            {
+              "start": "09:30",
+              "end": "19:10",
+              "person": "BALDO ELIO"
+            }
+          ],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "15:30",
+              "person": "GAETANO MICHELANGELO"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
+          "alb0b": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "CUSCITO ANGELO"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "PASCUAL LEANDRO"
+            }
+          ],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "MOTTER MICHELE"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "LIMONTA YESIEL"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "COMPER SIMONE"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "BUSTOS KEVIN"
+            }
+          ],
+          "ex_1796303613347_rcv1": [],
+          "ex_1796303613347_l06r": [],
+          "ex_1796303613347_jhr7": [],
+          "ex_1796303613347_9ojz": [],
+          "ex_1796303613347_8eue": [],
+          "ex_1796303613347_wu11": [],
+          "ex_1796303613347_bz3p": [],
+          "ex_1796303613347_bs8w": [],
+          "ex_1796303613347_8tbo": [],
+          "ex_1796303613347_pqhq": [],
+          "ex_1796303613347_kxfy": [],
+          "ex_1796303613348_koxu": [],
+          "ex_1796303613348_y5ef": [],
+          "ex_1796303613348_btd3": [],
+          "ex_1796303613348_0p1m": [],
+          "ex_1796303613348_7wsg": [],
+          "ex_1796303613348_kyda": [],
+          "ex_1796303613348_a2q1": [],
+          "ex_1796303613348_wjdo": [],
+          "ex_1796303613348_iset": [],
+          "ex_1796303613348_m8e0": [],
+          "ex_1796303613348_kl03": [],
+          "ex_1796303613348_amv4": [],
+          "ex_1796303613348_f4de": [],
+          "ex_1796303613348_o600": [],
+          "ex_1796303613349_jrc3": [],
+          "ex_1796303613349_xq4m": [],
+          "ex_1796303613349_1c9o": [],
+          "ex_1796303613349_dro1": [],
+          "ex_1796303613349_wf3p": [],
+          "ex_1796303613349_1k1u": [],
+          "ex_1796304063975": [],
+          "ex_1796377505585_y3h5": [],
+          "ex_1796377505585_0ii8": [],
+          "ex_1796377505585_m91t": [],
+          "ex_1796377505585_3jkp": [],
+          "ex_1796650851188": []
+        },
+        "_edited": {
+          "0": {
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true,
+            "ex_1796303613347_qdd2": true,
+            "ex_1796303613347_hrd3": true,
+            "ex_1796303613347_rcv1": true,
+            "ex_1796303613347_l06r": true,
+            "ex_1796303613347_jhr7": true,
+            "ex_1796303613347_9ojz": true,
+            "ex_1796303613347_8eue": true,
+            "ex_1796303613347_wu11": true,
+            "ex_1796303613347_bz3p": true,
+            "ex_1796303613347_bs8w": true,
+            "ex_1796303613347_8tbo": true,
+            "ex_1796303613347_pqhq": true,
+            "ex_1796303613347_kxfy": true,
+            "ex_1796303613348_koxu": true,
+            "ex_1796303613348_y5ef": true,
+            "ex_1796303613348_btd3": true,
+            "ex_1796303613348_0p1m": true,
+            "ex_1796303613348_7wsg": true,
+            "ex_1796303613348_kyda": true,
+            "ex_1796303613348_a2q1": true,
+            "ex_1796303613348_wjdo": true,
+            "ex_1796303613348_iset": true,
+            "ex_1796303613348_m8e0": true,
+            "ex_1796303613348_kl03": true,
+            "ex_1796303613348_amv4": true,
+            "ex_1796303613348_f4de": true,
+            "ex_1796303613348_o600": true,
+            "ex_1796303613349_jrc3": true,
+            "ex_1796303613349_xq4m": true,
+            "ex_1796303613349_1c9o": true,
+            "ex_1796303613349_dro1": true,
+            "ex_1796303613349_wf3p": true,
+            "ex_1796303613349_1k1u": true,
+            "ex_1796304063975": true,
+            "ex_1796377505584_21s0": true,
+            "ex_1796377505584_8vft": true,
+            "ex_1796377505585_y3h5": true,
+            "ex_1796377505585_0ii8": true,
+            "ex_1796377505585_m91t": true,
+            "ex_1796377505585_3jkp": true
+          },
+          "1": {
+            "ex_1796303613347_qdd2": true,
+            "ex_1796303613347_hrd3": true,
+            "ex_1796303613347_rcv1": true,
+            "ex_1796303613347_l06r": true,
+            "ex_1796303613347_jhr7": true,
+            "ex_1796303613347_9ojz": true,
+            "ex_1796303613347_8eue": true,
+            "ex_1796303613347_wu11": true,
+            "ex_1796303613347_bz3p": true,
+            "ex_1796303613347_bs8w": true,
+            "ex_1796303613347_8tbo": true,
+            "ex_1796303613347_pqhq": true,
+            "ex_1796303613347_kxfy": true,
+            "ex_1796303613348_koxu": true,
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true,
+            "ex_1796303613348_y5ef": true,
+            "ex_1796303613348_btd3": true,
+            "ex_1796303613348_0p1m": true,
+            "ex_1796303613348_7wsg": true,
+            "ex_1796303613348_kyda": true,
+            "ex_1796303613348_a2q1": true,
+            "ex_1796303613348_wjdo": true,
+            "ex_1796303613348_iset": true,
+            "ex_1796303613348_m8e0": true,
+            "ex_1796303613348_kl03": true,
+            "ex_1796303613348_amv4": true,
+            "ex_1796303613348_f4de": true,
+            "ex_1796303613348_o600": true,
+            "ex_1796303613349_jrc3": true,
+            "ex_1796303613349_xq4m": true,
+            "ex_1796303613349_1c9o": true,
+            "ex_1796303613349_dro1": true,
+            "ex_1796303613349_wf3p": true,
+            "ex_1796303613349_1k1u": true,
+            "ex_1796377505584_21s0": true,
+            "ex_1796377505584_8vft": true,
+            "ex_1796377505585_y3h5": true,
+            "ex_1796377505585_0ii8": true,
+            "ex_1796377505585_m91t": true,
+            "ex_1796377505585_3jkp": true
+          },
+          "2": {
+            "p-1a": true,
+            "ex_1796303613347_qdd2": true,
+            "ex_1796303613347_hrd3": true,
+            "ex_1796303613347_rcv1": true,
+            "ex_1796303613347_l06r": true,
+            "ex_1796303613347_jhr7": true,
+            "ex_1796303613347_9ojz": true,
+            "ex_1796303613347_8eue": true,
+            "ex_1796303613347_wu11": true,
+            "ex_1796303613347_bz3p": true,
+            "ex_1796303613347_bs8w": true,
+            "ex_1796303613347_8tbo": true,
+            "ex_1796303613347_pqhq": true,
+            "ex_1796303613347_kxfy": true,
+            "ex_1796303613348_koxu": true,
+            "ex_1796303613348_y5ef": true,
+            "ex_1796303613348_btd3": true,
+            "ex_1796303613348_0p1m": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true,
+            "ex_1796303613348_7wsg": true,
+            "ex_1796303613348_kyda": true,
+            "ex_1796303613348_a2q1": true,
+            "ex_1796303613348_wjdo": true,
+            "ex_1796303613348_iset": true,
+            "ex_1796303613348_m8e0": true,
+            "ex_1796303613348_kl03": true,
+            "ex_1796303613348_amv4": true,
+            "ex_1796303613348_f4de": true,
+            "ex_1796303613348_o600": true,
+            "ex_1796303613349_jrc3": true,
+            "ex_1796303613349_xq4m": true,
+            "ex_1796303613349_1c9o": true,
+            "ex_1796303613349_dro1": true,
+            "ex_1796303613349_wf3p": true,
+            "ex_1796303613349_1k1u": true,
+            "ex_1796377505584_21s0": true,
+            "ex_1796377505584_8vft": true,
+            "ex_1796377505585_y3h5": true,
+            "ex_1796377505585_0ii8": true,
+            "ex_1796377505585_m91t": true,
+            "ex_1796377505585_3jkp": true
+          },
+          "3": {
+            "ex_1796303613347_qdd2": true,
+            "ex_1796303613347_hrd3": true,
+            "ex_1796303613347_rcv1": true,
+            "ex_1796303613347_l06r": true,
+            "ex_1796303613347_jhr7": true,
+            "ex_1796303613347_9ojz": true,
+            "ex_1796303613347_8eue": true,
+            "ex_1796303613347_wu11": true,
+            "ex_1796303613347_bz3p": true,
+            "ex_1796303613347_bs8w": true,
+            "ex_1796303613347_8tbo": true,
+            "ex_1796303613347_pqhq": true,
+            "ex_1796303613347_kxfy": true,
+            "ex_1796303613348_koxu": true,
+            "ex_1796303613348_y5ef": true,
+            "ex_1796303613348_btd3": true,
+            "ex_1796303613348_0p1m": true,
+            "ex_1796303613348_7wsg": true,
+            "ex_1796303613348_kyda": true,
+            "ex_1796303613348_a2q1": true,
+            "ex_1796303613348_wjdo": true,
+            "ex_1796303613348_iset": true,
+            "ex_1796303613348_m8e0": true,
+            "ex_1796303613348_kl03": true,
+            "ex_1796303613348_amv4": true,
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true,
+            "ex_1796303613348_f4de": true,
+            "ex_1796303613348_o600": true,
+            "ex_1796303613349_jrc3": true,
+            "ex_1796303613349_xq4m": true,
+            "ex_1796303613349_1c9o": true,
+            "ex_1796303613349_dro1": true,
+            "ex_1796303613349_wf3p": true,
+            "ex_1796303613349_1k1u": true,
+            "ex_1796377505584_21s0": true,
+            "ex_1796377505584_8vft": true,
+            "ex_1796377505585_y3h5": true,
+            "ex_1796377505585_0ii8": true,
+            "ex_1796377505585_m91t": true,
+            "ex_1796377505585_3jkp": true
+          },
+          "4": {
+            "ex_1796303613347_qdd2": true,
+            "ex_1796303613347_hrd3": true,
+            "ex_1796303613347_rcv1": true,
+            "ex_1796303613347_l06r": true,
+            "ex_1796303613347_jhr7": true,
+            "ex_1796303613347_9ojz": true,
+            "ex_1796303613347_8eue": true,
+            "ex_1796303613347_wu11": true,
+            "ex_1796303613347_bz3p": true,
+            "ex_1796303613347_bs8w": true,
+            "ex_1796303613347_8tbo": true,
+            "ex_1796303613347_pqhq": true,
+            "ex_1796303613347_kxfy": true,
+            "ex_1796303613348_koxu": true,
+            "ex_1796303613348_y5ef": true,
+            "ex_1796303613348_btd3": true,
+            "ex_1796303613348_0p1m": true,
+            "ex_1796303613348_7wsg": true,
+            "ex_1796303613348_kyda": true,
+            "ex_1796303613348_a2q1": true,
+            "ex_1796303613348_wjdo": true,
+            "ex_1796303613348_iset": true,
+            "ex_1796303613348_m8e0": true,
+            "ex_1796303613348_kl03": true,
+            "ex_1796303613348_amv4": true,
+            "ex_1796303613348_f4de": true,
+            "ex_1796303613348_o600": true,
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true,
+            "ex_1796303613349_jrc3": true,
+            "ex_1796303613349_xq4m": true,
+            "ex_1796303613349_1c9o": true,
+            "ex_1796303613349_dro1": true,
+            "ex_1796303613349_wf3p": true,
+            "ex_1796303613349_1k1u": true,
+            "ex_1796377505584_21s0": true,
+            "ex_1796377505584_8vft": true,
+            "ex_1796377505585_y3h5": true,
+            "ex_1796377505585_0ii8": true,
+            "ex_1796377505585_m91t": true,
+            "ex_1796377505585_3jkp": true
+          },
+          "5": {
+            "ex_1796303613347_qdd2": true,
+            "ex_1796303613347_hrd3": true,
+            "ex_1796303613347_rcv1": true,
+            "ex_1796303613347_l06r": true,
+            "ex_1796303613347_jhr7": true,
+            "ex_1796303613347_9ojz": true,
+            "ex_1796303613347_8eue": true,
+            "ex_1796303613347_wu11": true,
+            "ex_1796303613347_bz3p": true,
+            "ex_1796303613347_bs8w": true,
+            "ex_1796303613347_8tbo": true,
+            "ex_1796303613347_pqhq": true,
+            "ex_1796303613347_kxfy": true,
+            "ex_1796303613348_koxu": true,
+            "ex_1796303613348_y5ef": true,
+            "ex_1796303613348_btd3": true,
+            "ex_1796303613348_0p1m": true,
+            "ex_1796303613348_7wsg": true,
+            "ex_1796303613348_kyda": true,
+            "ex_1796303613348_a2q1": true,
+            "ex_1796303613348_wjdo": true,
+            "ex_1796303613348_iset": true,
+            "ex_1796303613348_m8e0": true,
+            "ex_1796303613348_kl03": true,
+            "ex_1796303613348_amv4": true,
+            "ex_1796303613348_f4de": true,
+            "ex_1796303613348_o600": true,
+            "ex_1796303613349_jrc3": true,
+            "ex_1796303613349_xq4m": true,
+            "ex_1796303613349_1c9o": true,
+            "ex_1796303613349_dro1": true,
+            "ex_1796303613349_wf3p": true,
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true,
+            "ex_1796303613349_1k1u": true,
+            "ex_1796377505584_21s0": true,
+            "ex_1796377505584_8vft": true,
+            "ex_1796377505585_y3h5": true,
+            "ex_1796377505585_0ii8": true,
+            "ex_1796377505585_m91t": true,
+            "ex_1796377505585_3jkp": true,
+            "ex_1796650851188": true
+          },
+          "6": {
+            "ex_1796303613347_qdd2": true,
+            "ex_1796303613347_hrd3": true,
+            "ex_1796303613347_rcv1": true,
+            "ex_1796303613347_l06r": true,
+            "ex_1796303613347_jhr7": true,
+            "ex_1796303613347_9ojz": true,
+            "ex_1796303613347_8eue": true,
+            "ex_1796303613347_wu11": true,
+            "ex_1796303613347_bz3p": true,
+            "ex_1796303613347_bs8w": true,
+            "ex_1796303613347_8tbo": true,
+            "ex_1796303613347_pqhq": true,
+            "ex_1796303613347_kxfy": true,
+            "ex_1796303613348_koxu": true,
+            "ex_1796303613348_y5ef": true,
+            "ex_1796303613348_btd3": true,
+            "ex_1796303613348_0p1m": true,
+            "ex_1796303613348_7wsg": true,
+            "ex_1796303613348_kyda": true,
+            "ex_1796303613348_a2q1": true,
+            "ex_1796303613348_wjdo": true,
+            "ex_1796303613348_iset": true,
+            "ex_1796303613348_m8e0": true,
+            "ex_1796303613348_kl03": true,
+            "ex_1796303613348_amv4": true,
+            "ex_1796303613348_f4de": true,
+            "ex_1796303613348_o600": true,
+            "ex_1796303613349_jrc3": true,
+            "ex_1796303613349_xq4m": true,
+            "ex_1796303613349_1c9o": true,
+            "ex_1796303613349_dro1": true,
+            "ex_1796303613349_wf3p": true,
+            "ex_1796303613349_1k1u": true,
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true,
+            "ex_1796377505584_21s0": true,
+            "ex_1796377505584_8vft": true,
+            "ex_1796377505585_y3h5": true,
+            "ex_1796377505585_0ii8": true,
+            "ex_1796377505585_m91t": true,
+            "ex_1796377505585_3jkp": true
+          }
+        },
+        "_extraSections": [
+          {
+            "id": "ex_1796303613347_rcv1",
+            "label": "Dolomiti Energia A",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796303613347_l06r",
+            "label": "Dolomiti Energia B",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796303613347_jhr7",
+            "label": "Dolomiti Energia C",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796303613347_9ojz",
+            "label": "Dolomiti Energia D",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796303613347_8eue",
+            "label": "Dolomiti Energia E",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796303613347_wu11",
+            "label": "Dolomiti Energia F",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796303613347_bz3p",
+            "label": "Dolomiti Energia G",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796303613347_bs8w",
+            "label": "Dolomiti Energia H",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796303613347_8tbo",
+            "label": "Dolomiti Energia I",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796304063975",
+            "label": "Dolomiti Energia J",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796303613347_pqhq",
+            "label": "Sportello famiglie consultorio",
+            "type": "extra",
+            "area": "p0",
+            "event": "Sportello famiglie consultorio"
+          },
+          {
+            "id": "ex_1796303613347_kxfy",
+            "label": "antincendio A",
+            "type": "extra",
+            "area": "piano +2",
+            "event": "antincendio"
+          },
+          {
+            "id": "ex_1796303613348_koxu",
+            "label": "antincendio B",
+            "type": "extra",
+            "area": "piano +2",
+            "event": "antincendio"
+          },
+          {
+            "id": "ex_1796303613348_y5ef",
+            "label": "Allestimenti mostra",
+            "type": "extra",
+            "area": "piano +2",
+            "event": "Allestimenti mostra"
+          },
+          {
+            "id": "ex_1796303613348_btd3",
+            "label": "compleanno",
+            "type": "extra",
+            "area": "compleanno",
+            "event": "compleanno"
+          },
+          {
+            "id": "ex_1796303613348_0p1m",
+            "label": "Beta test IO&AI",
+            "type": "extra",
+            "area": "Beta test IO&AI",
+            "event": "Beta test IO&AI"
+          },
+          {
+            "id": "ex_1796303613348_7wsg",
+            "label": "Allestimenti/ attività educative A",
+            "type": "extra",
+            "area": "segue il gruppo nelle sale",
+            "event": "Allestimenti/ attività educative"
+          },
+          {
+            "id": "ex_1796303613348_kyda",
+            "label": "Allestimenti/ attività educative B",
+            "type": "extra",
+            "area": "segue il gruppo nelle sale",
+            "event": "Allestimenti/ attività educative"
+          },
+          {
+            "id": "ex_1796303613348_a2q1",
+            "label": "Allestimenti/ attività educative C",
+            "type": "extra",
+            "area": "segue il gruppo nelle sale",
+            "event": "Allestimenti/ attività educative"
+          },
+          {
+            "id": "ex_1796303613348_wjdo",
+            "label": "Allestimenti/ attività educative D",
+            "type": "extra",
+            "area": "segue il gruppo nelle sale",
+            "event": "Allestimenti/ attività educative"
+          },
+          {
+            "id": "ex_1796303613348_iset",
+            "label": "Algoritmi al potere A",
+            "type": "extra",
+            "area": "Algoritmi al potere",
+            "event": "Algoritmi al potere"
+          },
+          {
+            "id": "ex_1796303613348_m8e0",
+            "label": "Algoritmi al potere B",
+            "type": "extra",
+            "area": "Algoritmi al potere",
+            "event": "Algoritmi al potere"
+          },
+          {
+            "id": "ex_1796303613348_kl03",
+            "label": "Algoritmi al potere C",
+            "type": "extra",
+            "area": "Algoritmi al potere",
+            "event": "Algoritmi al potere"
+          },
+          {
+            "id": "ex_1796303613348_amv4",
+            "label": "Algoritmi al potere D",
+            "type": "extra",
+            "area": "Algoritmi al potere",
+            "event": "Algoritmi al potere"
+          },
+          {
+            "id": "ex_1796303613348_f4de",
+            "label": "Confindustria A",
+            "type": "extra",
+            "area": "Confindustria",
+            "event": "Confindustria"
+          },
+          {
+            "id": "ex_1796303613348_o600",
+            "label": "Confindustria B",
+            "type": "extra",
+            "area": "Confindustria",
+            "event": "Confindustria"
+          },
+          {
+            "id": "ex_1796303613349_jrc3",
+            "label": "Inaugurazione mostra Io&AI A",
+            "type": "extra",
+            "area": "Inaugurazione mostra Io&AI",
+            "event": "Inaugurazione mostra Io&AI"
+          },
+          {
+            "id": "ex_1796303613349_xq4m",
+            "label": "Inaugurazione mostra Io&AI B",
+            "type": "extra",
+            "area": "Inaugurazione mostra Io&AI",
+            "event": "Inaugurazione mostra Io&AI"
+          },
+          {
+            "id": "ex_1796303613349_1c9o",
+            "label": "Inaugurazione mostra Io&AI C",
+            "type": "extra",
+            "area": "Inaugurazione mostra Io&AI",
+            "event": "Inaugurazione mostra Io&AI"
+          },
+          {
+            "id": "ex_1796303613349_dro1",
+            "label": "Inaugurazione mostra Io&AI D",
+            "type": "extra",
+            "area": "Inaugurazione mostra Io&AI",
+            "event": "Inaugurazione mostra Io&AI"
+          },
+          {
+            "id": "ex_1796303613349_wf3p",
+            "label": "Inaugurazione mostra Io&AI E",
+            "type": "extra",
+            "area": "Inaugurazione mostra Io&AI",
+            "event": "Inaugurazione mostra Io&AI"
+          },
+          {
+            "id": "ex_1796303613349_1k1u",
+            "label": "presentazione risultati progetto Save the prince",
+            "type": "extra",
+            "area": "presentazione risultati progetto Save the prince",
+            "event": "presentazione risultati progetto Save the prince"
+          },
+          {
+            "id": "ex_1796377505585_y3h5",
+            "label": "Dolomiti Energia K",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796377505585_0ii8",
+            "label": "Dolomiti Energia L",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796377505585_m91t",
+            "label": "Dolomiti Energia M",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796377505585_3jkp",
+            "label": "Dolomiti Energia N",
+            "type": "extra",
+            "area": "p-1 p0 p+1 p+2",
+            "event": "Dolomiti Energia"
+          },
+          {
+            "id": "ex_1796650851188",
+            "label": "Corso sicurezza",
+            "type": "extra",
+            "area": "Corso sicurezza",
+            "event": "Corso sicurezza"
+          }
+        ],
+        "_dayNotes": {
+          "0": "Referente: Sartori",
+          "1": "Referente ufficio: Camilla\n\nReferente antincendio: Ferretti Gianluca",
+          "2": "Referente ufficio: Camilla\n\nReferente antincendio: Tomasi Mauro",
+          "3": "Referente ufficio: Camilla\n\nReferente antincendio: Campanella Ilaria",
+          "4": "Referente ufficio: Camilla\n\nReferente antincendio: Tomasi Mauro",
+          "5": "Referente ufficio: Camilla\n\nReferente antincendio: Ferretti Gianluca",
+          "6": "Referente ufficio: Camilla\n\nReferente antincendio: Baldo Elio"
+        }
+      },
+      "publishedAt": "2026-12-07T13:41:16.378Z",
+      "publishedBy": "Andrea"
     }
   },
   "sections": [
@@ -26392,5 +28737,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-07T13:34:30.568Z"
+  "lastUpdated": "2026-12-07T13:41:17.072Z"
 }
