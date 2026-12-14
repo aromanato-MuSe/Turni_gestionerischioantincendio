@@ -25954,8 +25954,13 @@
           "ex_1796303613347_l06r": [
             {
               "start": "10:00",
-              "end": "14:30",
+              "end": "14:00",
               "person": "ROCCO GIOVANNA"
+            },
+            {
+              "start": "14:00",
+              "end": "14:30",
+              "person": "HOSNI NAOUFAL"
             }
           ],
           "ex_1796303613347_jhr7": [
@@ -25973,8 +25978,13 @@
           "ex_1796303613347_9ojz": [
             {
               "start": "10:00",
+              "end": "13:45",
+              "person": "TRENTINI ELISABETTA"
+            },
+            {
+              "start": "13:45",
               "end": "14:30",
-              "person": "IVASHCHUK NINA"
+              "person": "SARTORI CAMILLA"
             }
           ],
           "ex_1796303613347_8eue": [
@@ -26017,7 +26027,7 @@
             {
               "start": "14:30",
               "end": "19:00",
-              "person": "TRENTINI ELISABETTA"
+              "person": "HOSNI NAOUFAL"
             },
             {
               "start": "14:30",
@@ -26107,7 +26117,7 @@
             {
               "start": "19:00",
               "end": "19:30",
-              "person": "TRENTINI ELISABETTA"
+              "person": "HOSNI NAOUFAL"
             },
             {
               "start": "19:30",
@@ -28263,7 +28273,7 @@
           "6": "Referente ufficio: Camilla\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-07T13:41:16.378Z",
+      "publishedAt": "2026-12-14T08:55:58.815Z",
       "publishedBy": "Andrea"
     },
     "2026-W52": {
@@ -29875,5 +29885,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-09T16:33:54.630Z"
+  "lastUpdated": "2026-12-14T08:55:59.622Z"
 }
