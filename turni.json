@@ -26167,8 +26167,13 @@
           "p0a": [
             {
               "start": "09:40",
+              "end": "13:00",
+              "person": "DALPAS MATTEO"
+            },
+            {
+              "start": "13:00",
               "end": "14:30",
-              "person": "IVASHCHUK NINA"
+              "person": "LOSS Francesca"
             },
             {
               "start": "14:30",
@@ -28273,7 +28278,7 @@
           "6": "Referente ufficio: Camilla\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-14T08:55:58.815Z",
+      "publishedAt": "2026-12-15T08:43:37.209Z",
       "publishedBy": "Andrea"
     },
     "2026-W52": {
@@ -29912,5 +29917,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-14T11:18:57.932Z"
+  "lastUpdated": "2026-12-15T08:43:38.035Z"
 }
