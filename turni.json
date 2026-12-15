@@ -24962,7 +24962,7 @@
             },
             {
               "start": "15:30",
-              "end": "18:10",
+              "end": "19:10",
               "person": "CAMPANELLA ILARIA"
             }
           ],
@@ -25198,7 +25198,7 @@
             },
             {
               "start": "15:30",
-              "end": "18:10",
+              "end": "19:10",
               "person": "FERRETTI GIANLUCA"
             }
           ],
@@ -25918,7 +25918,7 @@
           "6": "Referente ufficio: Karlotta\nReferente antincendio: Ferretti"
         }
       },
-      "publishedAt": "2026-12-07T13:34:29.769Z",
+      "publishedAt": "2026-12-15T09:03:41.830Z",
       "publishedBy": "Andrea"
     },
     "2026-W51": {
@@ -29917,5 +29917,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-15T08:43:38.035Z"
+  "lastUpdated": "2026-12-15T09:03:42.614Z"
 }
