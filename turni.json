@@ -26442,11 +26442,11 @@
           "p2a": [
             {
               "start": "9:40",
-              "end": "11:30",
+              "end": "10:40",
               "person": "DALPAS MATTEO"
             },
             {
-              "start": "11:30",
+              "start": "10:40",
               "end": "13:30",
               "person": "BUSTOS KEVIN"
             },
@@ -26509,11 +26509,11 @@
           "alb1": [
             {
               "start": "09:40",
-              "end": "11:30",
+              "end": "10:40",
               "person": "BUSTOS KEVIN"
             },
             {
-              "start": "11:30",
+              "start": "10:40",
               "end": "12:30",
               "person": "ANGELI GABRIELE"
             },
@@ -28325,8 +28325,8 @@
           "6": "Referente ufficio: Camilla\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-16T09:22:34.586Z",
-      "publishedBy": "Andrea"
+      "publishedAt": "2026-12-16T14:16:07.368Z",
+      "publishedBy": "Matteo"
     },
     "2026-W52": {
       "schedule": {
@@ -29493,15 +29493,13 @@
       "id": "p-1a",
       "label": "Piano −1a",
       "type": "piano",
-      "area": "Dinosauri zona 1,2,3 /DNA",
-      "nSlots": 2
+      "area": "Dinosauri zona 1,2,3 /DNA"
     },
     {
       "id": "p-1b",
       "label": "Piano −1b",
       "type": "piano",
-      "area": "Mostre temporanee piccolo vuoto/Serra",
-      "nSlots": 2
+      "area": "Mostre temporanee piccolo vuoto/Serra"
     },
     {
       "id": "p0a",
@@ -29580,12 +29578,6 @@
       "label": "Referente",
       "type": "referente",
       "area": "Referente di giornata"
-    },
-    {
-      "id": "ex_1787500861773",
-      "label": "EVENTO X",
-      "type": "extra",
-      "area": "EVENTO X"
     }
   ],
   "staff": [
@@ -29964,5 +29956,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-16T09:22:35.317Z"
+  "lastUpdated": "2026-12-16T14:16:08.101Z"
 }
