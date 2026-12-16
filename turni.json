@@ -26439,7 +26439,12 @@
           ],
           "p2a": [
             {
-              "start": "09:40",
+              "start": "9:40",
+              "end": "11:30",
+              "person": "DALPAS MATTEO"
+            },
+            {
+              "start": "11:30",
               "end": "13:30",
               "person": "BUSTOS KEVIN"
             },
@@ -26502,6 +26507,16 @@
           "alb1": [
             {
               "start": "09:40",
+              "end": "11:30",
+              "person": "BUSTOS KEVIN"
+            },
+            {
+              "start": "11:30",
+              "end": "12:30",
+              "person": "ANGELI GABRIELE"
+            },
+            {
+              "start": "12:30",
               "end": "13:30",
               "person": "FERRETTI GIANLUCA"
             },
@@ -27008,7 +27023,13 @@
               "person": "LIMONTA YESIEL"
             }
           ],
-          "ref": [],
+          "ref": [
+            {
+              "start": "09:40",
+              "end": "18:10",
+              "person": ""
+            }
+          ],
           "alb0a": [
             {
               "start": "09:30",
@@ -28278,7 +28299,7 @@
           "6": "Referente ufficio: Camilla\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-15T08:43:37.209Z",
+      "publishedAt": "2026-12-16T09:17:42.930Z",
       "publishedBy": "Andrea"
     },
     "2026-W52": {
@@ -29917,5 +29938,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-15T09:03:42.614Z"
+  "lastUpdated": "2026-12-16T09:17:43.792Z"
 }
