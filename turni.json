@@ -27037,13 +27037,7 @@
               "person": "LIMONTA YESIEL"
             }
           ],
-          "ref": [
-            {
-              "start": "09:40",
-              "end": "18:10",
-              "person": ""
-            }
-          ],
+          "ref": [],
           "alb0a": [
             {
               "start": "09:30",
@@ -27305,6 +27299,11 @@
           "ref": [
             {
               "start": "09:30",
+              "end": "13:30",
+              "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "14:30",
               "end": "19:10",
               "person": "FERRETTI GIANLUCA"
             }
@@ -27419,11 +27418,6 @@
               "start": "09:40",
               "end": "12:30",
               "person": "MARCHETTI NANCY"
-            },
-            {
-              "start": "12:30",
-              "end": "",
-              "person": ""
             }
           ],
           "ex_1797412870035": [
@@ -27569,6 +27563,11 @@
           "ref": [
             {
               "start": "09:30",
+              "end": "13:30",
+              "person": "BALDO ELIO"
+            },
+            {
+              "start": "14:30",
               "end": "19:10",
               "person": "BALDO ELIO"
             }
@@ -28335,7 +28334,7 @@
           "6": "Referente ufficio: Camilla\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-18T09:41:59.651Z",
+      "publishedAt": "2026-12-18T09:49:36.851Z",
       "publishedBy": "Andrea"
     },
     "2026-W52": {
@@ -29974,5 +29973,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-18T09:42:00.446Z"
+  "lastUpdated": "2026-12-18T09:49:37.648Z"
 }
