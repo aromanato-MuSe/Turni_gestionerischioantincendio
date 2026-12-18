@@ -26719,7 +26719,7 @@
             {
               "start": "09:40",
               "end": "10:30",
-              "person": "SARTORI CAMILLA"
+              "person": "DALPAS MATTEO"
             },
             {
               "start": "10:30",
@@ -26834,9 +26834,9 @@
           ],
           "ex_1796303613348_btd3": [
             {
-              "start": "18:00",
+              "start": "18:10",
               "end": "18:30",
-              "person": "GAETANO MICHELANGELO"
+              "person": "RICCIO ROSARIA"
             }
           ],
           "ex_1796303613348_f4de": [
@@ -26946,8 +26946,13 @@
           "p0b": [
             {
               "start": "09:40",
-              "end": "14:30",
+              "end": "12:30",
               "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "12:30",
+              "end": "14:30",
+              "person": "MARCHETTI NANCY"
             },
             {
               "start": "14:30",
@@ -27000,7 +27005,7 @@
             {
               "start": "12:30",
               "end": "14:30",
-              "person": "MARCHETTI NANCY"
+              "person": "FERRETTI GIANLUCA"
             },
             {
               "start": "14:30",
@@ -27198,7 +27203,7 @@
             {
               "start": "14:30",
               "end": "19:10",
-              "person": "CUSCITO ANGELO"
+              "person": "ORANGIFARD NIMA"
             }
           ],
           "p0a": [
@@ -27294,7 +27299,7 @@
             {
               "start": "14:30",
               "end": "19:10",
-              "person": "ORANGIFARD NIMA"
+              "person": "CUSCITO ANGELO"
             }
           ],
           "ref": [
@@ -27414,6 +27419,11 @@
               "start": "09:40",
               "end": "12:30",
               "person": "MARCHETTI NANCY"
+            },
+            {
+              "start": "12:30",
+              "end": "",
+              "person": ""
             }
           ],
           "ex_1797412870035": [
@@ -28325,8 +28335,8 @@
           "6": "Referente ufficio: Camilla\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-16T14:17:36.255Z",
-      "publishedBy": "Matteo"
+      "publishedAt": "2026-12-18T09:41:59.651Z",
+      "publishedBy": "Andrea"
     },
     "2026-W52": {
       "schedule": {
@@ -29493,13 +29503,15 @@
       "id": "p-1a",
       "label": "Piano −1a",
       "type": "piano",
-      "area": "Dinosauri zona 1,2,3 /DNA"
+      "area": "Dinosauri zona 1,2,3 /DNA",
+      "nSlots": 2
     },
     {
       "id": "p-1b",
       "label": "Piano −1b",
       "type": "piano",
-      "area": "Mostre temporanee piccolo vuoto/Serra"
+      "area": "Mostre temporanee piccolo vuoto/Serra",
+      "nSlots": 2
     },
     {
       "id": "p0a",
@@ -29578,6 +29590,12 @@
       "label": "Referente",
       "type": "referente",
       "area": "Referente di giornata"
+    },
+    {
+      "id": "ex_1787500861773",
+      "label": "EVENTO X",
+      "type": "extra",
+      "area": "EVENTO X"
     }
   ],
   "staff": [
@@ -29956,5 +29974,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-16T14:17:36.419Z"
+  "lastUpdated": "2026-12-18T09:42:00.446Z"
 }
