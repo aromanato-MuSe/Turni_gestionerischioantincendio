@@ -26922,8 +26922,13 @@
             },
             {
               "start": "15:30",
+              "end": "17:30",
+              "person": "NARDELLI ANNA MARIA"
+            },
+            {
+              "start": "17:30",
               "end": "18:10",
-              "person": "FERRETTI GIANLUCA"
+              "person": "BELIOUS AYA"
             }
           ],
           "p0a": [
@@ -26956,8 +26961,13 @@
             },
             {
               "start": "14:30",
-              "end": "18:10",
+              "end": "15:30",
               "person": "NARDELLI ANNA MARIA"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "FERRETTI GIANLUCA"
             }
           ],
           "p1a": [
@@ -26968,8 +26978,13 @@
             },
             {
               "start": "13:30",
-              "end": "18:10",
+              "end": "17:30",
               "person": "BELIOUS AYA"
+            },
+            {
+              "start": "17:30",
+              "end": "18:10",
+              "person": "NARDELLI ANNA MARIA"
             }
           ],
           "p1b": [
@@ -28334,7 +28349,7 @@
           "6": "Referente ufficio: Camilla\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-18T12:36:34.293Z",
+      "publishedAt": "2026-12-18T14:22:26.179Z",
       "publishedBy": "Andrea"
     },
     "2026-W52": {
@@ -31480,5 +31495,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-18T14:15:34.501Z"
+  "lastUpdated": "2026-12-18T14:22:26.908Z"
 }
