@@ -28379,7 +28379,7 @@
           ],
           "ex_1796404485581_1": [
             {
-              "start": "11:00",
+              "start": "10:00",
               "end": "14:00",
               "person": "CARIA ALBERTO",
               "note": "Lobby"
@@ -28527,7 +28527,7 @@
             {
               "start": "09:40",
               "end": "15:30",
-              "person": "ORANGIFARD NIMA"
+              "person": "BUSTOS KEVIN"
             },
             {
               "start": "15:30",
@@ -28663,7 +28663,7 @@
             {
               "start": "09:40",
               "end": "12:30",
-              "person": "AGNOLETTO Michael"
+              "person": "CUSCITO ANGELO"
             },
             {
               "start": "12:30",
@@ -28692,7 +28692,7 @@
             {
               "start": "13:30",
               "end": "18:10",
-              "person": "AGNOLETTO Michael"
+              "person": "CUSCITO ANGELO"
             }
           ],
           "ref": [],
@@ -29137,7 +29137,7 @@
             {
               "start": "09:40",
               "end": "14:30",
-              "person": "CUSCITO ANGELO"
+              "person": "AGNOLETTO Michael"
             },
             {
               "start": "14:30",
@@ -29268,7 +29268,7 @@
             {
               "start": "15:30",
               "end": "19:10",
-              "person": "CUSCITO ANGELO"
+              "person": "AGNOLETTO Michael"
             }
           ],
           "alb0b": [
@@ -29493,7 +29493,7 @@
           "6": "Referente ufficio: Andrea\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-14T11:18:56.896Z",
+      "publishedAt": "2026-12-18T13:04:08.464Z",
       "publishedBy": "Andrea"
     }
   },
@@ -29967,5 +29967,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-18T12:36:35.056Z"
+  "lastUpdated": "2026-12-18T13:04:09.172Z"
 }
