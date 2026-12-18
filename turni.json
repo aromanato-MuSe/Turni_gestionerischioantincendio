@@ -27054,11 +27054,11 @@
           "alb1": [
             {
               "start": "09:40",
-              "end": "13:30",
+              "end": "13:40",
               "person": "RICCIO ROSARIA"
             },
             {
-              "start": "13:30",
+              "start": "13:40",
               "end": "18:10",
               "person": "HOSNI NAOUFAL"
             }
@@ -28334,7 +28334,7 @@
           "6": "Referente ufficio: Camilla\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-18T09:49:36.851Z",
+      "publishedAt": "2026-12-18T12:36:34.293Z",
       "publishedBy": "Andrea"
     },
     "2026-W52": {
@@ -29819,12 +29819,6 @@
       "pin": "2826"
     },
     {
-      "cog": "MAXI OOH",
-      "nom": "",
-      "contratto": 1,
-      "pin": "8354"
-    },
-    {
       "cog": "MICHELETTI",
       "nom": "LORENZO",
       "contratto": 18,
@@ -29973,5 +29967,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-18T09:49:37.648Z"
+  "lastUpdated": "2026-12-18T12:36:35.056Z"
 }
