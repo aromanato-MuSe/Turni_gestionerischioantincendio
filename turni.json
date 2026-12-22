@@ -28428,7 +28428,8 @@
             }
           ],
           "ex_1796404717872": [],
-          "ex_1797247104011": []
+          "ex_1797247104011": [],
+          "ex_1797939867198": []
         },
         "1": {
           "p-1a": [
@@ -28463,8 +28464,13 @@
             },
             {
               "start": "13:30",
-              "end": "18:10",
+              "end": "15:00",
               "person": "KHAN IJAZ"
+            },
+            {
+              "start": "15:00",
+              "end": "18:10",
+              "person": "IVASHCHUK NINA"
             }
           ],
           "p0b": [
@@ -28535,8 +28541,13 @@
             },
             {
               "start": "14:00",
-              "end": "18:10",
+              "end": "15:00",
               "person": "BUTT Adeel"
+            },
+            {
+              "start": "15:00",
+              "end": "18:10",
+              "person": "KHAN IJAZ"
             }
           ],
           "p4": [
@@ -28612,6 +28623,13 @@
               "end": "14:20",
               "person": "IVASHCHUK NINA",
               "note": "Supporto sui piani, chiedere al referente in turno"
+            }
+          ],
+          "ex_1797939867198": [
+            {
+              "start": "15:00",
+              "end": "18:00",
+              "person": "BUTT Adeel"
             }
           ]
         },
@@ -28779,7 +28797,8 @@
           "ex_1796404485581_0": [],
           "ex_1796404485581_1": [],
           "ex_1796404717872": [],
-          "ex_1797247104011": []
+          "ex_1797247104011": [],
+          "ex_1797939867198": []
         },
         "3": {
           "p-1a": [
@@ -28950,7 +28969,8 @@
           "ex_1796404485581_0": [],
           "ex_1796404485581_1": [],
           "ex_1796404717872": [],
-          "ex_1797247104011": []
+          "ex_1797247104011": [],
+          "ex_1797939867198": []
         },
         "4": {
           "p-1a": [],
@@ -28972,7 +28992,8 @@
           "ex_1796404485581_0": [],
           "ex_1796404485581_1": [],
           "ex_1796404717872": [],
-          "ex_1797247104011": []
+          "ex_1797247104011": [],
+          "ex_1797939867198": []
         },
         "5": {
           "p-1a": [
@@ -29160,7 +29181,8 @@
           "ex_1796404485581_0": [],
           "ex_1796404485581_1": [],
           "ex_1796404717872": [],
-          "ex_1797247104011": []
+          "ex_1797247104011": [],
+          "ex_1797939867198": []
         },
         "6": {
           "p-1a": [
@@ -29353,7 +29375,8 @@
           "ex_1796404485581_0": [],
           "ex_1796404485581_1": [],
           "ex_1796404717872": [],
-          "ex_1797247104011": []
+          "ex_1797247104011": [],
+          "ex_1797939867198": []
         },
         "_edited": {
           "0": {
@@ -29393,7 +29416,8 @@
             "p1a": true,
             "p0a": true,
             "p1b": true,
-            "ex_1797247104011": true
+            "ex_1797247104011": true,
+            "ex_1797939867198": true
           },
           "2": {
             "alb0b": true,
@@ -29524,6 +29548,13 @@
             "type": "extra",
             "area": "Supporto",
             "event": "Supporto"
+          },
+          {
+            "id": "ex_1797939867198",
+            "label": "Corso formazione",
+            "type": "extra",
+            "area": "Corso formazione",
+            "event": "Corso formazione"
           }
         ],
         "_dayNotes": {
@@ -29535,7 +29566,7 @@
           "6": "Referente ufficio: Andrea\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-18T13:07:07.990Z",
+      "publishedAt": "2026-12-22T11:46:36.243Z",
       "publishedBy": "Andrea"
     },
     "2026-W53": {
@@ -31057,13 +31088,15 @@
       "id": "p-1a",
       "label": "Piano −1a",
       "type": "piano",
-      "area": "Dinosauri zona 1,2,3 /DNA"
+      "area": "Dinosauri zona 1,2,3 /DNA",
+      "nSlots": 2
     },
     {
       "id": "p-1b",
       "label": "Piano −1b",
       "type": "piano",
-      "area": "Mostre temporanee piccolo vuoto/Serra"
+      "area": "Mostre temporanee piccolo vuoto/Serra",
+      "nSlots": 2
     },
     {
       "id": "p0a",
@@ -31142,6 +31175,12 @@
       "label": "Referente",
       "type": "referente",
       "area": "Referente di giornata"
+    },
+    {
+      "id": "ex_1787500861773",
+      "label": "EVENTO X",
+      "type": "extra",
+      "area": "EVENTO X"
     }
   ],
   "staff": [
@@ -31514,5 +31553,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-19T21:51:07.672Z"
+  "lastUpdated": "2026-12-22T11:46:37.157Z"
 }
