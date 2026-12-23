@@ -28742,8 +28742,13 @@
             },
             {
               "start": "12:30",
+              "end": "15:30",
+              "person": "ROMANATO ANDREA"
+            },
+            {
+              "start": "15:30",
               "end": "18:10",
-              "person": "MORAL AYESA"
+              "person": "TRENTINI ELISABETTA"
             }
           ],
           "p3": [
@@ -29581,7 +29586,7 @@
           "6": "Referente ufficio: Andrea\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-23T10:13:53.338Z",
+      "publishedAt": "2026-12-23T10:32:32.841Z",
       "publishedBy": "Andrea"
     },
     "2026-W53": {
@@ -31568,5 +31573,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-23T10:13:54.148Z"
+  "lastUpdated": "2026-12-23T10:32:33.592Z"
 }
