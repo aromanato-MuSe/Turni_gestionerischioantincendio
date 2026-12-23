@@ -28661,6 +28661,11 @@
           "p0a": [
             {
               "start": "09:40",
+              "end": "10:00",
+              "person": "ROMANATO ANDREA"
+            },
+            {
+              "start": "10:00",
               "end": "13:30",
               "person": "ORANGIFARD NIMA"
             },
@@ -28674,7 +28679,7 @@
             {
               "start": "09:40",
               "end": "14:00",
-              "person": "LOSS Francesca"
+              "person": "IVASHCHUK NINA"
             },
             {
               "start": "14:00",
@@ -28698,8 +28703,13 @@
           "p1b": [
             {
               "start": "09:40",
+              "end": "14:00",
+              "person": "LOSS Francesca"
+            },
+            {
+              "start": "14:00",
               "end": "15:30",
-              "person": "FIKRI Mohamed"
+              "person": "ROMANATO ANDREA"
             },
             {
               "start": "15:30",
@@ -29566,8 +29576,8 @@
           "6": "Referente ufficio: Andrea\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-22T11:46:36.243Z",
-      "publishedBy": "Andrea"
+      "publishedAt": "2026-12-23T08:57:32.134Z",
+      "publishedBy": "Andrea (mobile)"
     },
     "2026-W53": {
       "schedule": {
@@ -31088,15 +31098,13 @@
       "id": "p-1a",
       "label": "Piano −1a",
       "type": "piano",
-      "area": "Dinosauri zona 1,2,3 /DNA",
-      "nSlots": 2
+      "area": "Dinosauri zona 1,2,3 /DNA"
     },
     {
       "id": "p-1b",
       "label": "Piano −1b",
       "type": "piano",
-      "area": "Mostre temporanee piccolo vuoto/Serra",
-      "nSlots": 2
+      "area": "Mostre temporanee piccolo vuoto/Serra"
     },
     {
       "id": "p0a",
@@ -31175,12 +31183,6 @@
       "label": "Referente",
       "type": "referente",
       "area": "Referente di giornata"
-    },
-    {
-      "id": "ex_1787500861773",
-      "label": "EVENTO X",
-      "type": "extra",
-      "area": "EVENTO X"
     }
   ],
   "staff": [
@@ -31553,5 +31555,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-22T11:46:37.157Z"
+  "lastUpdated": "2026-12-23T08:57:43.043Z"
 }
