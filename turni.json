@@ -30528,27 +30528,16 @@
           "alb2": [
             {
               "start": "12:40",
-              "end": "16:30",
-              "person": "CUSCITO ANGELO"
-            },
-            {
-              "start": "16:30",
               "end": "17:00",
-              "person": "CAMPANELLA ILARIA"
+              "person": "CARTA PIERPAOLO"
             },
             {
               "start": "17:00",
               "end": "19:10",
-              "person": "CUSCITO ANGELO"
-            }
-          ],
-          "ex_1797601639985_70th": [
-            {
-              "start": "17:00",
-              "end": "19:10",
               "person": "CAMPANELLA ILARIA"
             }
           ],
+          "ex_1797601639985_70th": [],
           "ex_1797601639985_iaay": [
             {
               "start": "18:00",
@@ -31099,8 +31088,8 @@
           "6": "Referente ufficio: Karlotta\n\nReferente antincendio: \n9:30-14:30 Baldo Elio\n14:30-17:10 Campanella Ilaria"
         }
       },
-      "publishedAt": "2026-12-18T14:15:33.708Z",
-      "publishedBy": "Andrea"
+      "publishedAt": "2026-12-23T11:00:57.414Z",
+      "publishedBy": "Karlotta"
     }
   },
   "sections": [
@@ -31108,15 +31097,13 @@
       "id": "p-1a",
       "label": "Piano −1a",
       "type": "piano",
-      "area": "Dinosauri zona 1,2,3 /DNA",
-      "nSlots": 2
+      "area": "Dinosauri zona 1,2,3 /DNA"
     },
     {
       "id": "p-1b",
       "label": "Piano −1b",
       "type": "piano",
-      "area": "Mostre temporanee piccolo vuoto/Serra",
-      "nSlots": 2
+      "area": "Mostre temporanee piccolo vuoto/Serra"
     },
     {
       "id": "p0a",
@@ -31195,12 +31182,6 @@
       "label": "Referente",
       "type": "referente",
       "area": "Referente di giornata"
-    },
-    {
-      "id": "ex_1787500861773",
-      "label": "EVENTO X",
-      "type": "extra",
-      "area": "EVENTO X"
     }
   ],
   "staff": [
@@ -31573,5 +31554,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-23T10:32:33.592Z"
+  "lastUpdated": "2026-12-23T11:00:58.378Z"
 }
