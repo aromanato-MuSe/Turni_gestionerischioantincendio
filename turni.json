@@ -28970,7 +28970,7 @@
             {
               "start": "12:30",
               "end": "17:10",
-              "person": "FIKRI Mohamed"
+              "person": "HOSNI NAOUFAL"
             }
           ],
           "alb2": [
@@ -29586,7 +29586,7 @@
           "6": "Referente ufficio: Andrea\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-23T10:32:32.841Z",
+      "publishedAt": "2026-12-23T12:03:00.787Z",
       "publishedBy": "Andrea"
     },
     "2026-W53": {
@@ -31097,13 +31097,15 @@
       "id": "p-1a",
       "label": "Piano −1a",
       "type": "piano",
-      "area": "Dinosauri zona 1,2,3 /DNA"
+      "area": "Dinosauri zona 1,2,3 /DNA",
+      "nSlots": 2
     },
     {
       "id": "p-1b",
       "label": "Piano −1b",
       "type": "piano",
-      "area": "Mostre temporanee piccolo vuoto/Serra"
+      "area": "Mostre temporanee piccolo vuoto/Serra",
+      "nSlots": 2
     },
     {
       "id": "p0a",
@@ -31182,6 +31184,12 @@
       "label": "Referente",
       "type": "referente",
       "area": "Referente di giornata"
+    },
+    {
+      "id": "ex_1787500861773",
+      "label": "EVENTO X",
+      "type": "extra",
+      "area": "EVENTO X"
     }
   ],
   "staff": [
@@ -31554,5 +31562,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-23T11:04:59.790Z"
+  "lastUpdated": "2026-12-23T12:03:01.554Z"
 }
