@@ -30537,7 +30537,18 @@
               "person": "CAMPANELLA ILARIA"
             }
           ],
-          "ex_1797601639985_70th": [],
+          "ex_1797601639985_70th": [
+            {
+              "start": "12:40",
+              "end": "15.00",
+              "person": "DORIGHI MARCO"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "DORIGHI MARCO"
+            }
+          ],
           "ex_1797601639985_iaay": [
             {
               "start": "18:00",
@@ -31088,7 +31099,7 @@
           "6": "Referente ufficio: Karlotta\n\nReferente antincendio: \n9:30-14:30 Baldo Elio\n14:30-17:10 Campanella Ilaria"
         }
       },
-      "publishedAt": "2026-12-23T11:04:59.546Z",
+      "publishedAt": "2026-12-23T15:37:18.291Z",
       "publishedBy": "Karlotta"
     }
   },
@@ -31097,15 +31108,13 @@
       "id": "p-1a",
       "label": "Piano −1a",
       "type": "piano",
-      "area": "Dinosauri zona 1,2,3 /DNA",
-      "nSlots": 2
+      "area": "Dinosauri zona 1,2,3 /DNA"
     },
     {
       "id": "p-1b",
       "label": "Piano −1b",
       "type": "piano",
-      "area": "Mostre temporanee piccolo vuoto/Serra",
-      "nSlots": 2
+      "area": "Mostre temporanee piccolo vuoto/Serra"
     },
     {
       "id": "p0a",
@@ -31184,12 +31193,6 @@
       "label": "Referente",
       "type": "referente",
       "area": "Referente di giornata"
-    },
-    {
-      "id": "ex_1787500861773",
-      "label": "EVENTO X",
-      "type": "extra",
-      "area": "EVENTO X"
     }
   ],
   "staff": [
@@ -31298,6 +31301,12 @@
       "nom": "Davide",
       "contratto": 0,
       "pin": "3871"
+    },
+    {
+      "cog": "DORIGHI",
+      "nom": "MARCO",
+      "contratto": 0,
+      "pin": "6717"
     },
     {
       "cog": "ELHALI",
@@ -31562,5 +31571,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-23T12:03:01.554Z"
+  "lastUpdated": "2026-12-23T15:37:19.234Z"
 }
