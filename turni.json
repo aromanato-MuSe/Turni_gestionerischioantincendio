@@ -28837,7 +28837,7 @@
             {
               "start": "09:40",
               "end": "14:30",
-              "person": "FERRETTI GIANLUCA"
+              "person": "TOMASI MAURO"
             },
             {
               "start": "14:30",
@@ -28861,7 +28861,7 @@
             {
               "start": "09:40",
               "end": "14:30",
-              "person": "TOMASI MAURO"
+              "person": "SIMONI EVELYN"
             },
             {
               "start": "14:30",
@@ -29586,7 +29586,7 @@
           "6": "Referente ufficio: Andrea\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-23T12:03:00.787Z",
+      "publishedAt": "2026-12-24T10:02:03.076Z",
       "publishedBy": "Andrea"
     },
     "2026-W53": {
@@ -31108,13 +31108,15 @@
       "id": "p-1a",
       "label": "Piano −1a",
       "type": "piano",
-      "area": "Dinosauri zona 1,2,3 /DNA"
+      "area": "Dinosauri zona 1,2,3 /DNA",
+      "nSlots": 2
     },
     {
       "id": "p-1b",
       "label": "Piano −1b",
       "type": "piano",
-      "area": "Mostre temporanee piccolo vuoto/Serra"
+      "area": "Mostre temporanee piccolo vuoto/Serra",
+      "nSlots": 2
     },
     {
       "id": "p0a",
@@ -31193,6 +31195,12 @@
       "label": "Referente",
       "type": "referente",
       "area": "Referente di giornata"
+    },
+    {
+      "id": "ex_1787500861773",
+      "label": "EVENTO X",
+      "type": "extra",
+      "area": "EVENTO X"
     }
   ],
   "staff": [
@@ -31571,5 +31579,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-23T15:37:19.234Z"
+  "lastUpdated": "2026-12-24T10:02:03.893Z"
 }
