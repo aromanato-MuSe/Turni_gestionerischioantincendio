@@ -29048,8 +29048,13 @@
             },
             {
               "start": "13:30",
-              "end": "19:10",
+              "end": "14:30",
               "person": "KHAN IJAZ"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "FERRETTI GIANLUCA"
             }
           ],
           "p0b": [
@@ -29098,7 +29103,7 @@
             {
               "start": "14:30",
               "end": "19:10",
-              "person": "FERRETTI GIANLUCA"
+              "person": "KHAN IJAZ"
             }
           ],
           "p2b": [
@@ -29575,7 +29580,7 @@
           "6": "Referente ufficio: Andrea\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-26T08:52:12.366Z",
+      "publishedAt": "2026-12-26T11:14:59.370Z",
       "publishedBy": "Andrea"
     },
     "2026-W53": {
@@ -31197,13 +31202,29 @@
       "cog": "AGNOLETTO",
       "nom": "Michael",
       "contratto": 18,
-      "pin": "8408"
+      "pin": "8408",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            1
+          ]
+        }
+      ]
     },
     {
       "cog": "ANGELI",
       "nom": "GABRIELE",
       "contratto": 18,
-      "pin": "7401"
+      "pin": "7401",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            0
+          ]
+        }
+      ]
     },
     {
       "cog": "BALDO",
@@ -31212,7 +31233,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "8544"
+      "pin": "8544",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            0
+          ]
+        }
+      ]
     },
     {
       "cog": "BELIOUS",
@@ -31231,13 +31260,29 @@
       "cog": "BUSTOS",
       "nom": "KEVIN",
       "contratto": 18,
-      "pin": "8267"
+      "pin": "8267",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            0
+          ]
+        }
+      ]
     },
     {
       "cog": "BUTT",
       "nom": "Adeel",
       "contratto": 18,
-      "pin": "6239"
+      "pin": "6239",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            3
+          ]
+        }
+      ]
     },
     {
       "cog": "CAMPANELLA",
@@ -31246,7 +31291,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "1366"
+      "pin": "1366",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            0
+          ]
+        }
+      ]
     },
     {
       "cog": "CARIA",
@@ -31255,7 +31308,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "6356"
+      "pin": "6356",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            2
+          ]
+        }
+      ]
     },
     {
       "cog": "CARTA",
@@ -31270,7 +31331,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "9874"
+      "pin": "9874",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            0
+          ]
+        }
+      ]
     },
     {
       "cog": "CUSCITO",
@@ -31279,7 +31348,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "5986"
+      "pin": "5986",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            2
+          ]
+        }
+      ]
     },
     {
       "cog": "DALIPI",
@@ -31309,7 +31386,15 @@
       "cog": "ELHALI",
       "nom": "MANAR",
       "contratto": 18,
-      "pin": "3674"
+      "pin": "3674",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            3
+          ]
+        }
+      ]
     },
     {
       "cog": "FERRETTI",
@@ -31318,13 +31403,29 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "6001"
+      "pin": "6001",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            0
+          ]
+        }
+      ]
     },
     {
       "cog": "FIKRI",
       "nom": "Mohamed",
       "contratto": 18,
-      "pin": "5128"
+      "pin": "5128",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            1
+          ]
+        }
+      ]
     },
     {
       "cog": "GAETANO",
@@ -31333,7 +31434,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "9967"
+      "pin": "9967",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            0
+          ]
+        }
+      ]
     },
     {
       "cog": "GIACOMETTI",
@@ -31342,7 +31451,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "9095"
+      "pin": "9095",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            4
+          ]
+        }
+      ]
     },
     {
       "cog": "GIACOMOZZI",
@@ -31375,7 +31492,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "1528"
+      "pin": "1528",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            4
+          ]
+        }
+      ]
     },
     {
       "cog": "IVASHCHUK",
@@ -31384,7 +31509,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "8575"
+      "pin": "8575",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            6
+          ]
+        }
+      ]
     },
     {
       "cog": "KHAN",
@@ -31393,7 +31526,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "2552"
+      "pin": "2552",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            0
+          ]
+        }
+      ]
     },
     {
       "cog": "LIMONTA",
@@ -31402,13 +31543,29 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "5057"
+      "pin": "5057",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            5
+          ]
+        }
+      ]
     },
     {
       "cog": "LOSS",
       "nom": "Francesca",
       "contratto": 18,
-      "pin": "6697"
+      "pin": "6697",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            2
+          ]
+        }
+      ]
     },
     {
       "cog": "MARCHETTI",
@@ -31417,7 +31574,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "2826"
+      "pin": "2826",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            1
+          ]
+        }
+      ]
     },
     {
       "cog": "MICHELETTI",
@@ -31426,7 +31591,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "1984"
+      "pin": "1984",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            2
+          ]
+        }
+      ]
     },
     {
       "cog": "MONTEMURRO",
@@ -31444,7 +31617,15 @@
       "cog": "MOTTER",
       "nom": "MICHELE",
       "contratto": 18,
-      "pin": "6900"
+      "pin": "6900",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            0
+          ]
+        }
+      ]
     },
     {
       "cog": "NARDELLI",
@@ -31453,7 +31634,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "8881"
+      "pin": "8881",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            2
+          ]
+        }
+      ]
     },
     {
       "cog": "ORANGIFARD",
@@ -31462,7 +31651,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "1830"
+      "pin": "1830",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            4
+          ]
+        }
+      ]
     },
     {
       "cog": "PASCUAL",
@@ -31471,7 +31668,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "3055"
+      "pin": "3055",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            3
+          ]
+        }
+      ]
     },
     {
       "cog": "PUSCEDDU",
@@ -31480,7 +31685,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "2742"
+      "pin": "2742",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            0
+          ]
+        }
+      ]
     },
     {
       "cog": "RADA",
@@ -31498,7 +31711,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "6376"
+      "pin": "6376",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            0
+          ]
+        }
+      ]
     },
     {
       "cog": "ROCCO",
@@ -31507,7 +31728,16 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "5994"
+      "pin": "5994",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            5,
+            6
+          ]
+        }
+      ]
     },
     {
       "cog": "ROMANATO",
@@ -31522,7 +31752,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "1134"
+      "pin": "1134",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            4
+          ]
+        }
+      ]
     },
     {
       "cog": "SARTORI",
@@ -31538,7 +31776,15 @@
         "sezioniEscluse": []
       },
       "pin": "8232",
-      "ref": false
+      "ref": false,
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            4
+          ]
+        }
+      ]
     },
     {
       "cog": "SIMONI",
@@ -31547,7 +31793,16 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "2831"
+      "pin": "2831",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            5,
+            6
+          ]
+        }
+      ]
     },
     {
       "cog": "TOMASI",
@@ -31556,7 +31811,15 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "3012"
+      "pin": "3012",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            0
+          ]
+        }
+      ]
     },
     {
       "cog": "TRENTINI",
@@ -31565,8 +31828,16 @@
       "vincoli": {
         "sezioniEscluse": []
       },
-      "pin": "4101"
+      "pin": "4101",
+      "riposo": [
+        {
+          "dal": "2026-12-28",
+          "giorni": [
+            1
+          ]
+        }
+      ]
     }
   ],
-  "lastUpdated": "2026-12-26T08:52:13.009Z"
+  "lastUpdated": "2026-12-26T11:15:00.128Z"
 }
