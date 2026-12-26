@@ -29044,7 +29044,7 @@
             {
               "start": "09:40",
               "end": "13:30",
-              "person": "CARIA ALBERTO"
+              "person": "FERRETTI GIANLUCA"
             },
             {
               "start": "13:30",
@@ -29098,7 +29098,7 @@
             {
               "start": "14:30",
               "end": "19:10",
-              "person": "CARIA ALBERTO"
+              "person": "FERRETTI GIANLUCA"
             }
           ],
           "p2b": [
@@ -29137,18 +29137,7 @@
               "person": "CUSCITO ANGELO"
             }
           ],
-          "ref": [
-            {
-              "start": "09:40",
-              "end": "14:30",
-              "person": "FERRETTI GIANLUCA"
-            },
-            {
-              "start": "15:30",
-              "end": "19:10",
-              "person": "FERRETTI GIANLUCA"
-            }
-          ],
+          "ref": [],
           "alb0a": [
             {
               "start": "09:30",
@@ -29586,7 +29575,7 @@
           "6": "Referente ufficio: Andrea\n\nReferente antincendio: Baldo Elio"
         }
       },
-      "publishedAt": "2026-12-24T10:02:03.076Z",
+      "publishedAt": "2026-12-26T08:52:12.366Z",
       "publishedBy": "Andrea"
     },
     "2026-W53": {
@@ -31579,5 +31568,5 @@
       "pin": "4101"
     }
   ],
-  "lastUpdated": "2026-12-24T10:02:03.893Z"
+  "lastUpdated": "2026-12-26T08:52:13.009Z"
 }
