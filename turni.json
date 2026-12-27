@@ -29286,7 +29286,7 @@
             {
               "start": "14:30",
               "end": "19:10",
-              "person": "FERRETTI GIANLUCA"
+              "person": "BALDO ELIO"
             }
           ],
           "p2b": [
@@ -29303,9 +29303,9 @@
           ],
           "p3": [
             {
-              "start": "09:40",
+              "start": "09:30",
               "end": "13:30",
-              "person": "FERRETTI GIANLUCA"
+              "person": "BALDO ELIO"
             },
             {
               "start": "13:30",
@@ -29327,14 +29327,14 @@
           ],
           "ref": [
             {
-              "start": "09:30",
+              "start": "09:40",
               "end": "14:30",
-              "person": "BALDO ELIO"
+              "person": "FERRETTI GIANLUCA"
             },
             {
               "start": "15:30",
               "end": "19:10",
-              "person": "BALDO ELIO"
+              "person": "FERRETTI GIANLUCA"
             }
           ],
           "alb0a": [
@@ -29577,11 +29577,11 @@
           "2": "Referente ufficio: Andrea\n\nReferente antincendio: Tomasi Mauro",
           "3": "Referente ufficio: Andrea\n\nReferente antincendio: \n- Tomasi Mauro 9.30-14.30\n- Baldo Elio 14.30-17.10",
           "5": "Referente ufficio: Andrea\n\nReferente antincendio: Ferretti Gianluca",
-          "6": "Referente ufficio: Andrea\n\nReferente antincendio: Baldo Elio"
+          "6": "Referente ufficio: Andrea\n\nReferente antincendio: Ferretti Gianluca"
         }
       },
-      "publishedAt": "2026-12-26T18:14:03.041Z",
-      "publishedBy": "Andrea (mobile)"
+      "publishedAt": "2026-12-27T08:55:10.263Z",
+      "publishedBy": "Andrea"
     },
     "2026-W53": {
       "schedule": {
@@ -31102,13 +31102,15 @@
       "id": "p-1a",
       "label": "Piano −1a",
       "type": "piano",
-      "area": "Dinosauri zona 1,2,3 /DNA"
+      "area": "Dinosauri zona 1,2,3 /DNA",
+      "nSlots": 2
     },
     {
       "id": "p-1b",
       "label": "Piano −1b",
       "type": "piano",
-      "area": "Mostre temporanee piccolo vuoto/Serra"
+      "area": "Mostre temporanee piccolo vuoto/Serra",
+      "nSlots": 2
     },
     {
       "id": "p0a",
@@ -31187,6 +31189,12 @@
       "label": "Referente",
       "type": "referente",
       "area": "Referente di giornata"
+    },
+    {
+      "id": "ex_1787500861773",
+      "label": "EVENTO X",
+      "type": "extra",
+      "area": "EVENTO X"
     }
   ],
   "staff": [
@@ -31831,5 +31839,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-26T18:14:16.876Z"
+  "lastUpdated": "2026-12-27T08:55:10.819Z"
 }
