@@ -29328,11 +29328,11 @@
           "ref": [
             {
               "start": "09:40",
-              "end": "14:30",
+              "end": "15:30",
               "person": "FERRETTI GIANLUCA"
             },
             {
-              "start": "15:30",
+              "start": "16:00",
               "end": "19:10",
               "person": "FERRETTI GIANLUCA"
             }
@@ -29580,8 +29580,9 @@
           "6": "Referente ufficio: Andrea\n\nReferente antincendio: Ferretti Gianluca"
         }
       },
-      "publishedAt": "2026-12-27T08:55:10.263Z",
-      "publishedBy": "Andrea"
+      "publishedAt": "2026-12-27T16:35:39.051Z",
+      "publishedFrom": "mobile",
+      "publishedBy": "Andrea (mobile)"
     },
     "2026-W53": {
       "schedule": {
@@ -31839,5 +31840,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-27T09:03:44.851Z"
+  "lastUpdated": "2026-12-27T16:35:39.052Z"
 }
