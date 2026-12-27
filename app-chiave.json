@@ -1,0 +1,10 @@
+{
+ "v": 1,
+ "kdf": "PBKDF2-SHA256",
+ "it": 200000,
+ "salt": "FrXPso07fN/A12fqRQtB8g==",
+ "iv": "xSnQ2LDljh+B0npM",
+ "ct": "hyj8lE3dVBRTWA/4QKhVRbx6QfnDYYaJnpH744Jcyra6GzFGPCXKbqE22cFscK9DhBw8HijcCxg=",
+ "at": "2026-12-27T10:07:38.944Z",
+ "by": "Andrea"
+}
