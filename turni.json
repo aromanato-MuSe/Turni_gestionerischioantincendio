@@ -29627,7 +29627,8 @@
             {
               "start": "09:40",
               "end": "13:30",
-              "person": "FERRETTI GIANLUCA"
+              "person": "ELHALI MANAR",
+              "note": "(Maxi Ooh)"
             },
             {
               "start": "13:30",
@@ -29637,12 +29638,18 @@
             {
               "start": "14:00",
               "end": "14:30",
-              "person": "ELHALI MANAR"
+              "person": "FERRETTI GIANLUCA"
             },
             {
               "start": "14:30",
-              "end": "18:10",
+              "end": "15:00",
               "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "15:00",
+              "end": "18:10",
+              "person": "SIMONI EVELYN",
+              "note": "(Maxi Ooh)"
             },
             {
               "start": "18:10",
@@ -29655,7 +29662,7 @@
             {
               "start": "09:40",
               "end": "13:30",
-              "person": "HOSNI NAOUFAL"
+              "person": "FERRETTI GIANLUCA"
             },
             {
               "start": "13:30",
@@ -29690,13 +29697,13 @@
           "p2b": [
             {
               "start": "09:40",
-              "end": "14:30",
+              "end": "15:00",
               "person": "CUSCITO ANGELO"
             },
             {
-              "start": "14:30",
+              "start": "15:00",
               "end": "18:10",
-              "person": "HOSNI NAOUFAL"
+              "person": "FERRETTI GIANLUCA"
             }
           ],
           "p3": [
@@ -31094,8 +31101,8 @@
           "6": "Referente ufficio: Karlotta\n\nReferente antincendio: \n9:30-14:30 Baldo Elio\n14:30-17:10 Campanella Ilaria"
         }
       },
-      "publishedAt": "2026-12-27T09:03:44.087Z",
-      "publishedBy": "Andrea"
+      "publishedAt": "2026-12-28T10:17:48.080Z",
+      "publishedBy": "Karlotta"
     }
   },
   "sections": [
@@ -31103,15 +31110,13 @@
       "id": "p-1a",
       "label": "Piano −1a",
       "type": "piano",
-      "area": "Dinosauri zona 1,2,3 /DNA",
-      "nSlots": 2
+      "area": "Dinosauri zona 1,2,3 /DNA"
     },
     {
       "id": "p-1b",
       "label": "Piano −1b",
       "type": "piano",
-      "area": "Mostre temporanee piccolo vuoto/Serra",
-      "nSlots": 2
+      "area": "Mostre temporanee piccolo vuoto/Serra"
     },
     {
       "id": "p0a",
@@ -31190,12 +31195,6 @@
       "label": "Referente",
       "type": "referente",
       "area": "Referente di giornata"
-    },
-    {
-      "id": "ex_1787500861773",
-      "label": "EVENTO X",
-      "type": "extra",
-      "area": "EVENTO X"
     }
   ],
   "staff": [
@@ -31840,5 +31839,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-27T16:35:39.052Z"
+  "lastUpdated": "2026-12-28T10:17:48.912Z"
 }
