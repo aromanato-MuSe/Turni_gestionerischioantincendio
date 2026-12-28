@@ -32694,6 +32694,1465 @@
       },
       "publishedAt": "2026-12-28T15:57:39.441Z",
       "publishedBy": "Andrea"
+    },
+    "2027-W01": {
+      "schedule": {
+        "0": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "TRENTINI ELISABETTA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "FERRETTI GIANLUCA"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "15:10",
+              "person": "FIKRI Mohamed"
+            },
+            {
+              "start": "15:10",
+              "end": "19:10",
+              "person": "NARDELLI ANNA MARIA"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "PASCUAL LEANDRO"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "TRENTINI ELISABETTA"
+            },
+            {
+              "start": "19:10",
+              "end": "20:00",
+              "person": "SIMONI EVELYN",
+              "note": "CHIUSURA"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "12:30",
+              "end": "14:30",
+              "person": "SIMONI EVELYN"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "SANTOS NAYARA"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "BELIOUS AYA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "MARCHETTI NANCY"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "SANTOS NAYARA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "BUSTOS KEVIN"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "ORANGIFARD NIMA"
+            },
+            {
+              "start": "13:30",
+              "end": "14:30",
+              "person": "SARTORI CAMILLA"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "LIMONTA YESIEL"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "SILVESTRI DARIO"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "PASCUAL LEANDRO"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "13:10",
+              "person": "TOMASI MAURO"
+            },
+            {
+              "start": "13:10",
+              "end": "19:10",
+              "person": "AGNOLETTO Michael"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "HUSSAIN SADAM"
+            },
+            {
+              "start": "13:30",
+              "end": "14:30",
+              "person": "LIMONTA YESIEL"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "ORANGIFARD NIMA"
+            }
+          ],
+          "ref": [],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "13:30",
+              "person": "IVASHCHUK NINA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
+          "alb0b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "BUTT Adeel"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "HUSSAIN SADAM"
+            }
+          ],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "14:10",
+              "person": "NARDELLI ANNA MARIA"
+            },
+            {
+              "start": "14:10",
+              "end": "19:10",
+              "person": "TOMASI MAURO"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "CUSCITO ANGELO"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "SIMONI EVELYN"
+            }
+          ],
+          "ex_1798039192470_qtlv": [],
+          "ex_1798039192470_u70h": []
+        },
+        "1": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "ORANGIFARD NIMA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "ANGELI GABRIELE"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "ROCCO GIOVANNA"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "LIMONTA YESIEL"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "CAMPANELLA ILARIA"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "RICCIO ROSARIA"
+            },
+            {
+              "start": "13:30",
+              "end": "14:30",
+              "person": "SIMONI EVELYN"
+            },
+            {
+              "start": "14:30",
+              "end": "20:00",
+              "person": "TOMASI MAURO",
+              "note": "CHIUSURA"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "CAMPANELLA ILARIA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "MICHELETTI LORENZO"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "BELIOUS AYA"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "NARDELLI ANNA MARIA"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "13:10",
+              "person": "CUSCITO ANGELO"
+            },
+            {
+              "start": "13:10",
+              "end": "14:30",
+              "person": "SARTORI CAMILLA"
+            },
+            {
+              "start": "14:30",
+              "end": "15:30",
+              "person": "BELIOUS AYA"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "COMPER SIMONE"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "NARDELLI ANNA MARIA"
+            },
+            {
+              "start": "13:30",
+              "end": "14:30",
+              "person": "IVASHCHUK NINA"
+            },
+            {
+              "start": "14:30",
+              "end": "15:10",
+              "person": "SIMONI EVELYN"
+            },
+            {
+              "start": "15:10",
+              "end": "19:10",
+              "person": "SANTOS NAYARA"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "KHAN IJAZ"
+            },
+            {
+              "start": "12:30",
+              "end": "13:10",
+              "person": "SARTORI CAMILLA"
+            },
+            {
+              "start": "13:10",
+              "end": "19:10",
+              "person": "CARTA PIERPAOLO"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "COMPER SIMONE"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "RICCIO ROSARIA"
+            }
+          ],
+          "ref": [],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "13:30",
+              "person": "TOMASI MAURO"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "KHAN IJAZ"
+            }
+          ],
+          "alb0b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "BUSTOS KEVIN"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "ORANGIFARD NIMA"
+            }
+          ],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "14:10",
+              "person": "SANTOS NAYARA"
+            },
+            {
+              "start": "14:10",
+              "end": "19:10",
+              "person": "CUSCITO ANGELO"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "SILVESTRI DARIO"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "LIMONTA YESIEL"
+            }
+          ],
+          "ex_1798039192470_qtlv": [],
+          "ex_1798039192470_u70h": []
+        },
+        "2": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "ANGELI GABRIELE"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "SILVESTRI DARIO"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "KHAN IJAZ"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "HUSSAIN SADAM"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "BELIOUS AYA"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "RICCIO ROSARIA"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "ROCCO GIOVANNA"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "FERRETTI GIANLUCA"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "TOMASI MAURO"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "FIKRI Mohamed"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "TRENTINI ELISABETTA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "CARTA PIERPAOLO"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "CAMPANELLA ILARIA"
+            },
+            {
+              "start": "14:30",
+              "end": "20:00",
+              "person": "TOMASI MAURO",
+              "note": "CHIUSURA"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "BUTT Adeel"
+            },
+            {
+              "start": "12:30",
+              "end": "14:30",
+              "person": "SARTORI CAMILLA"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "HUSSAIN SADAM"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "AGNOLETTO Michael"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "LIMONTA YESIEL"
+            }
+          ],
+          "ref": [],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "15:30",
+              "person": "COMPER SIMONE"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "CAMPANELLA ILARIA"
+            }
+          ],
+          "alb0b": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "ORANGIFARD NIMA"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "RICCIO ROSARIA"
+            }
+          ],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "LIMONTA YESIEL"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "BUTT Adeel"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "PUSCEDDU ERNESTO"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "SILVESTRI DARIO"
+            }
+          ],
+          "ex_1798039192470_qtlv": [],
+          "ex_1798039192470_u70h": []
+        },
+        "3": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "13:10",
+              "person": "BALDO ELIO"
+            },
+            {
+              "start": "13:10",
+              "end": "18:10",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "RICCIO ROSARIA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "HUSSAIN SADAM"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "CAMPANELLA ILARIA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "FERRETTI GIANLUCA"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "KHAN IJAZ"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "BUSTOS KEVIN"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "CARTA PIERPAOLO"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "ORANGIFARD NIMA"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "PUSCEDDU ERNESTO"
+            },
+            {
+              "start": "14:30",
+              "end": "19:00",
+              "person": "COMPER SIMONE",
+              "note": "CHIUSURA"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "14:10",
+              "person": "SANTOS NAYARA"
+            },
+            {
+              "start": "14:10",
+              "end": "18:10",
+              "person": "BALDO ELIO"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "BUFFA Francesco"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "12:10",
+              "person": "GIACOMETTI FRANCESCO"
+            },
+            {
+              "start": "12:10",
+              "end": "18:10",
+              "person": "GAETANO MICHELANGELO"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "ORANGIFARD NIMA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "FIKRI Mohamed"
+            }
+          ],
+          "ref": [],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "13:30",
+              "person": "COMPER SIMONE"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "MICHELETTI LORENZO"
+            }
+          ],
+          "alb0b": [],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "SILVESTRI DARIO"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "KHAN IJAZ"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "ROCCO GIOVANNA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "RICCIO ROSARIA"
+            }
+          ],
+          "ex_1798039192470_qtlv": [],
+          "ex_1798039192470_u70h": []
+        },
+        "4": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "CUSCITO ANGELO"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "BUSTOS KEVIN"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "GAETANO MICHELANGELO"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "LOSS Francesca"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "NARDELLI ANNA MARIA"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "FIKRI Mohamed"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "AGNOLETTO Michael"
+            },
+            {
+              "start": "12:30",
+              "end": "14:30",
+              "person": "LOSS Francesca"
+            },
+            {
+              "start": "14:30",
+              "end": "19:00",
+              "person": "TOMASI MAURO",
+              "note": "CHIUSURA"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "TOMASI MAURO"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "MARCHETTI NANCY"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "ELHALI MANAR"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "LIMONTA YESIEL"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "CARTA PIERPAOLO"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "HOSNI NAOUFAL"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "BALDO ELIO"
+            },
+            {
+              "start": "12:30",
+              "end": "14:30",
+              "person": "AGNOLETTO Michael"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "BUTT Adeel"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "ROCCO GIOVANNA"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "CUSCITO ANGELO"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "PUSCEDDU ERNESTO"
+            },
+            {
+              "start": "14:30",
+              "end": "18:10",
+              "person": "CARTA PIERPAOLO"
+            }
+          ],
+          "ref": [],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "13:30",
+              "person": "BUTT Adeel"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "BALDO ELIO"
+            }
+          ],
+          "alb0b": [],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "LIMONTA YESIEL"
+            },
+            {
+              "start": "13:30",
+              "end": "18:10",
+              "person": "BUFFA Francesco"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "ANGELI GABRIELE"
+            },
+            {
+              "start": "15:30",
+              "end": "18:10",
+              "person": "AGNOLETTO Michael"
+            }
+          ],
+          "ex_1798039192470_qtlv": [
+            {
+              "start": "09:00",
+              "end": "09:30",
+              "person": "NARDELLI ANNA MARIA",
+              "note": "Piano 0"
+            }
+          ],
+          "ex_1798039192470_u70h": [
+            {
+              "start": "09:00",
+              "end": "09:30",
+              "person": "TOMASI MAURO",
+              "note": "Piano 1"
+            }
+          ]
+        },
+        "5": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "BELIOUS AYA"
+            },
+            {
+              "start": "14:30",
+              "end": "20:00",
+              "person": "PUSCEDDU ERNESTO",
+              "note": "CHIUSURA"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "NARDELLI ANNA MARIA"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "HUSSAIN SADAM"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "12:30",
+              "person": "LOSS Francesca"
+            },
+            {
+              "start": "12:30",
+              "end": "13:30",
+              "person": "KHAN IJAZ"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "PASCUAL LEANDRO"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "14:00",
+              "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "14:00",
+              "end": "19:10",
+              "person": "KHAN IJAZ"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "MONTEMURRO Alessio"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "BUSTOS KEVIN"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "15:10",
+              "person": "GIACOMOZZI GRAZIELLA"
+            },
+            {
+              "start": "15:10",
+              "end": "19:10",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "13:10",
+              "person": "CAMPANELLA ILARIA"
+            },
+            {
+              "start": "13:10",
+              "end": "19:10",
+              "person": "GAETANO MICHELANGELO"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "ELHALI MANAR"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "CUSCITO ANGELO"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "PUSCEDDU ERNESTO"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "MICHELETTI LORENZO"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "MARCHETTI NANCY"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "MONTEMURRO Alessio"
+            }
+          ],
+          "ref": [
+            {
+              "start": "09:30",
+              "end": "19:10",
+              "person": "FERRETTI GIANLUCA"
+            }
+          ],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "15:30",
+              "person": "BALDO ELIO"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "BELIOUS AYA"
+            }
+          ],
+          "alb0b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "HUSSAIN SADAM"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "BUTT Adeel"
+            }
+          ],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "14:10",
+              "person": "GIACOMETTI FRANCESCO"
+            },
+            {
+              "start": "14:10",
+              "end": "19:10",
+              "person": "CAMPANELLA ILARIA"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "CUSCITO ANGELO"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "HOSNI NAOUFAL"
+            }
+          ],
+          "ex_1798039192470_qtlv": [],
+          "ex_1798039192470_u70h": []
+        },
+        "6": {
+          "p-1a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "BELIOUS AYA"
+            },
+            {
+              "start": "13:30",
+              "end": "14:30",
+              "person": "PASCUAL LEANDRO"
+            },
+            {
+              "start": "14:30",
+              "end": "15:00",
+              "person": "SANTOS NAYARA"
+            },
+            {
+              "start": "15:00",
+              "end": "20:00",
+              "person": "PASCUAL LEANDRO",
+              "note": "CHIUSURA"
+            }
+          ],
+          "p-1b": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "FERRETTI GIANLUCA"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "AGNOLETTO Michael"
+            }
+          ],
+          "p0a": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "GIACOMETTI FRANCESCO"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "CARTA PIERPAOLO"
+            }
+          ],
+          "p0b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "CUSCITO ANGELO"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "BUTT Adeel"
+            }
+          ],
+          "p1a": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "MARCHETTI NANCY"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "BALDO ELIO"
+            }
+          ],
+          "p1b": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "MONTEMURRO Alessio"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "HUSSAIN SADAM"
+            }
+          ],
+          "p2a": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "CARTA PIERPAOLO"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "MICHELETTI LORENZO"
+            }
+          ],
+          "p2b": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "BALDO ELIO"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "FERRETTI GIANLUCA"
+            }
+          ],
+          "p3": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "SANTOS NAYARA"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "LIMONTA YESIEL"
+            }
+          ],
+          "p4": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "PUSCEDDU ERNESTO"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "ANGELI GABRIELE"
+            }
+          ],
+          "ref": [
+            {
+              "start": "09:30",
+              "end": "19:10",
+              "person": "CAMPANELLA ILARIA"
+            }
+          ],
+          "alb0a": [
+            {
+              "start": "09:30",
+              "end": "15:30",
+              "person": "GAETANO MICHELANGELO"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "CUSCITO ANGELO"
+            }
+          ],
+          "alb0b": [
+            {
+              "start": "09:40",
+              "end": "15:30",
+              "person": "GIACOMOZZI GRAZIELLA"
+            },
+            {
+              "start": "15:30",
+              "end": "19:10",
+              "person": "GIACOMETTI FRANCESCO"
+            }
+          ],
+          "alb1": [
+            {
+              "start": "09:40",
+              "end": "14:30",
+              "person": "HUSSAIN SADAM"
+            },
+            {
+              "start": "14:30",
+              "end": "19:10",
+              "person": "PUSCEDDU ERNESTO"
+            }
+          ],
+          "alb2": [
+            {
+              "start": "09:40",
+              "end": "13:30",
+              "person": "LIMONTA YESIEL"
+            },
+            {
+              "start": "13:30",
+              "end": "19:10",
+              "person": "HOSNI NAOUFAL"
+            }
+          ],
+          "ex_1798039192470_qtlv": [],
+          "ex_1798039192470_u70h": []
+        },
+        "_edited": {
+          "0": {
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true,
+            "ex_1798039192470_qtlv": true,
+            "ex_1798039192470_u70h": true
+          },
+          "1": {
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true,
+            "ex_1798039192470_qtlv": true,
+            "ex_1798039192470_u70h": true
+          },
+          "2": {
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true,
+            "ex_1798039192470_qtlv": true,
+            "ex_1798039192470_u70h": true
+          },
+          "3": {
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true,
+            "ex_1798039192470_qtlv": true,
+            "ex_1798039192470_u70h": true
+          },
+          "4": {
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true,
+            "ex_1798039192470_qtlv": true,
+            "ex_1798039192470_u70h": true
+          },
+          "5": {
+            "ex_1798039192470_qtlv": true,
+            "ex_1798039192470_u70h": true,
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true
+          },
+          "6": {
+            "ex_1798039192470_qtlv": true,
+            "ex_1798039192470_u70h": true,
+            "p-1a": true,
+            "p-1b": true,
+            "p0a": true,
+            "p0b": true,
+            "p1a": true,
+            "p1b": true,
+            "p2a": true,
+            "p2b": true,
+            "p3": true,
+            "p4": true,
+            "ref": true,
+            "alb0a": true,
+            "alb0b": true,
+            "alb1": true,
+            "alb2": true
+          }
+        },
+        "_extraSections": [
+          {
+            "id": "ex_1798039192470_qtlv",
+            "label": "1 antincendio A",
+            "type": "extra",
+            "area": "piano 0",
+            "event": "1 antincendio"
+          },
+          {
+            "id": "ex_1798039192470_u70h",
+            "label": "1 antincendio B",
+            "type": "extra",
+            "area": "piano 0",
+            "event": "1 antincendio"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-28T16:39:00.458Z",
+      "publishedBy": "Andrea"
     }
   },
   "sections": [
@@ -32921,7 +34380,7 @@
       "cog": "CARTA",
       "nom": "PIERPAOLO",
       "contratto": 0,
-      "pin": "9557"
+      "pin": "5428"
     },
     {
       "cog": "COMPER",
@@ -33438,5 +34897,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-28T15:57:40.054Z"
+  "lastUpdated": "2026-12-28T16:39:01.405Z"
 }
