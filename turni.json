@@ -30284,7 +30284,7 @@
             {
               "start": "12:30",
               "end": "17:10",
-              "person": "DORIGHI MARCO"
+              "person": "FIKRI Mohamed"
             }
           ],
           "ex_1797601639985_70th": [
@@ -30530,7 +30530,7 @@
             {
               "start": "12:40",
               "end": "17:00",
-              "person": "CARTA PIERPAOLO"
+              "person": "DORIGHI MARCO"
             },
             {
               "start": "17:00",
@@ -30538,18 +30538,7 @@
               "person": "CAMPANELLA ILARIA"
             }
           ],
-          "ex_1797601639985_70th": [
-            {
-              "start": "12:40",
-              "end": "15.00",
-              "person": "DORIGHI MARCO"
-            },
-            {
-              "start": "15:30",
-              "end": "19:10",
-              "person": "DORIGHI MARCO"
-            }
-          ],
+          "ex_1797601639985_70th": [],
           "ex_1797601639985_iaay": [
             {
               "start": "18:00",
@@ -30592,7 +30581,7 @@
             {
               "start": "13:30",
               "end": "19:10",
-              "person": "CARTA PIERPAOLO"
+              "person": "FERRETTI GIANLUCA"
             }
           ],
           "p0b": [
@@ -31096,11 +31085,11 @@
           "2": "Referente ufficio: Karlotta\n\nReferente antincendio: \nTomasi Mauro",
           "3": "Referente ufficio: Karlotta\n\nReferente antincendio: \n9:30-14:30 Ferretti Gianluca\n14:30-17:10 Campanella Ilaria",
           "4": "Referente ufficio: Karlotta\n\nReferente antincendio: \nCampanella Ilaria",
-          "5": "Referente ufficio: Karlotta\n\nReferente antincendio: \n9:30-14:30 Ferretti Gianluca\n14:30-17:10 Tomasi Mauro",
+          "5": "Referente ufficio: Karlotta\n\nReferente antincendio: \n9:30-12:30 Ferretti Gianluca\n13:30-14:30 Ferretti Gianluca\n14:30-17:10 Tomasi Mauro",
           "6": "Referente ufficio: Karlotta\n\nReferente antincendio: \n9:30-14:30 Baldo Elio\n14:30-17:10 Campanella Ilaria"
         }
       },
-      "publishedAt": "2026-12-29T12:47:13.493Z",
+      "publishedAt": "2026-12-29T13:11:51.985Z",
       "publishedBy": "Karlotta"
     },
     "2027-W02": {
@@ -34889,5 +34878,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-29T12:47:13.732Z"
+  "lastUpdated": "2026-12-29T13:11:52.765Z"
 }
