@@ -30284,7 +30284,7 @@
             {
               "start": "12:30",
               "end": "17:10",
-              "person": "CARTA PIERPAOLO"
+              "person": "DORIGHI MARCO"
             }
           ],
           "ex_1797601639985_70th": [
@@ -31100,9 +31100,8 @@
           "6": "Referente ufficio: Karlotta\n\nReferente antincendio: \n9:30-14:30 Baldo Elio\n14:30-17:10 Campanella Ilaria"
         }
       },
-      "publishedAt": "2026-12-28T16:46:53.936Z",
-      "publishedFrom": "mobile",
-      "publishedBy": "Andrea (mobile)"
+      "publishedAt": "2026-12-29T12:45:43.614Z",
+      "publishedBy": "Karlotta"
     },
     "2027-W02": {
       "schedule": {
@@ -34161,15 +34160,13 @@
       "id": "p-1a",
       "label": "Piano −1a",
       "type": "piano",
-      "area": "Dinosauri zona 1,2,3 /DNA",
-      "nSlots": 2
+      "area": "Dinosauri zona 1,2,3 /DNA"
     },
     {
       "id": "p-1b",
       "label": "Piano −1b",
       "type": "piano",
-      "area": "Mostre temporanee piccolo vuoto/Serra",
-      "nSlots": 2
+      "area": "Mostre temporanee piccolo vuoto/Serra"
     },
     {
       "id": "p0a",
@@ -34248,12 +34245,6 @@
       "label": "Referente",
       "type": "referente",
       "area": "Referente di giornata"
-    },
-    {
-      "id": "ex_1787500861773",
-      "label": "EVENTO X",
-      "type": "extra",
-      "area": "EVENTO X"
     }
   ],
   "staff": [
@@ -34898,5 +34889,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-28T16:46:53.936Z"
+  "lastUpdated": "2026-12-29T12:45:44.255Z"
 }
