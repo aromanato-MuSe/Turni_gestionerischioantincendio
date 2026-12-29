@@ -30783,12 +30783,12 @@
             {
               "start": "09:40",
               "end": "13:30",
-              "person": "CARTA PIERPAOLO"
+              "person": "FIKRI Mohamed"
             },
             {
               "start": "13:30",
               "end": "19:10",
-              "person": "MARCHETTI NANCY"
+              "person": "DORIGHI MARCO"
             }
           ],
           "p0b": [
@@ -30842,7 +30842,7 @@
             {
               "start": "13:30",
               "end": "19:10",
-              "person": "FIKRI Mohamed"
+              "person": "MARCHETTI NANCY"
             }
           ],
           "p2b": [
@@ -30921,7 +30921,7 @@
             {
               "start": "14:30",
               "end": "19:10",
-              "person": "CARTA PIERPAOLO"
+              "person": "FIKRI Mohamed"
             }
           ],
           "alb2": [
@@ -31100,7 +31100,7 @@
           "6": "Referente ufficio: Karlotta\n\nReferente antincendio: \n9:30-14:30 Baldo Elio\n14:30-17:10 Campanella Ilaria"
         }
       },
-      "publishedAt": "2026-12-29T12:45:43.614Z",
+      "publishedAt": "2026-12-29T12:47:13.493Z",
       "publishedBy": "Karlotta"
     },
     "2027-W02": {
@@ -34889,5 +34889,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-29T12:45:44.255Z"
+  "lastUpdated": "2026-12-29T12:47:13.732Z"
 }
