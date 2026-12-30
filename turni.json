@@ -29959,7 +29959,7 @@
             {
               "start": "09:40",
               "end": "13:30",
-              "person": "ORANGIFARD NIMA"
+              "person": "FERRETTI GIANLUCA"
             },
             {
               "start": "13:30",
@@ -30000,7 +30000,7 @@
             {
               "start": "14:30",
               "end": "18:10",
-              "person": "ORANGIFARD NIMA"
+              "person": "FERRETTI GIANLUCA"
             },
             {
               "start": "18:10",
@@ -30054,7 +30054,7 @@
             {
               "start": "15:30",
               "end": "18:10",
-              "person": "FERRETTI GIANLUCA"
+              "person": "ORANGIFARD NIMA"
             }
           ],
           "p3": [
@@ -30073,7 +30073,7 @@
             {
               "start": "09:40",
               "end": "14:30",
-              "person": "FERRETTI GIANLUCA"
+              "person": "ORANGIFARD NIMA"
             },
             {
               "start": "14:30",
@@ -31089,7 +31089,7 @@
           "6": "Referente ufficio: Karlotta\n\nReferente antincendio: \n9:30-14:30 Baldo Elio\n14:30-17:10 Campanella Ilaria"
         }
       },
-      "publishedAt": "2026-12-30T08:50:31.708Z",
+      "publishedAt": "2026-12-30T08:57:39.465Z",
       "publishedBy": "Karlotta"
     },
     "2027-W02": {
@@ -34878,5 +34878,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-30T08:50:33.303Z"
+  "lastUpdated": "2026-12-30T08:57:41.741Z"
 }
