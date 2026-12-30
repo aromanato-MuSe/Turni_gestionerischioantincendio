@@ -30679,13 +30679,7 @@
               "person": "RICCIO ROSARIA"
             }
           ],
-          "ref": [
-            {
-              "start": "09:30",
-              "end": "14:30",
-              "person": "FERRETTI GIANLUCA"
-            }
-          ],
+          "ref": [],
           "alb0a": [
             {
               "start": "09:40",
@@ -31089,8 +31083,8 @@
           "6": "Referente ufficio: Karlotta\n\nReferente antincendio: \n9:30-14:30 Baldo Elio\n14:30-17:10 Campanella Ilaria"
         }
       },
-      "publishedAt": "2026-12-30T08:57:39.465Z",
-      "publishedBy": "Karlotta"
+      "publishedAt": "2026-12-30T13:30:14.145Z",
+      "publishedBy": "Andrea"
     },
     "2027-W02": {
       "schedule": {
@@ -34149,13 +34143,15 @@
       "id": "p-1a",
       "label": "Piano −1a",
       "type": "piano",
-      "area": "Dinosauri zona 1,2,3 /DNA"
+      "area": "Dinosauri zona 1,2,3 /DNA",
+      "nSlots": 2
     },
     {
       "id": "p-1b",
       "label": "Piano −1b",
       "type": "piano",
-      "area": "Mostre temporanee piccolo vuoto/Serra"
+      "area": "Mostre temporanee piccolo vuoto/Serra",
+      "nSlots": 2
     },
     {
       "id": "p0a",
@@ -34234,6 +34230,12 @@
       "label": "Referente",
       "type": "referente",
       "area": "Referente di giornata"
+    },
+    {
+      "id": "ex_1787500861773",
+      "label": "EVENTO X",
+      "type": "extra",
+      "area": "EVENTO X"
     }
   ],
   "staff": [
@@ -34878,5 +34880,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-30T08:57:41.741Z"
+  "lastUpdated": "2026-12-30T13:30:14.663Z"
 }
