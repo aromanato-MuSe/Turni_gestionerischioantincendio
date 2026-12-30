@@ -30025,7 +30025,7 @@
             {
               "start": "09:40",
               "end": "14:30",
-              "person": "RICCIO ROSARIA"
+              "person": "ELHALI MANAR"
             },
             {
               "start": "14:30",
@@ -30099,7 +30099,7 @@
             {
               "start": "09:40",
               "end": "14:30",
-              "person": "ELHALI MANAR"
+              "person": "RICCIO ROSARIA"
             },
             {
               "start": "14:30",
@@ -31089,7 +31089,7 @@
           "6": "Referente ufficio: Karlotta\n\nReferente antincendio: \n9:30-14:30 Baldo Elio\n14:30-17:10 Campanella Ilaria"
         }
       },
-      "publishedAt": "2026-12-29T13:17:30.942Z",
+      "publishedAt": "2026-12-30T08:29:05.976Z",
       "publishedBy": "Karlotta"
     },
     "2027-W02": {
@@ -34878,5 +34878,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-29T13:17:31.668Z"
+  "lastUpdated": "2026-12-30T08:29:07.816Z"
 }
